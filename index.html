@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seeking Anonymity on the Internet: Knowledge Accumulation and Global Tor Usage (New Media &amp; Society)</title>
+<meta name="description" content="How do people learn to use Tor? Google search data from 247 countries (2013–2017) show that Tor is searched in less free countries to get around censorship, and used for Dark Web activity in more free countries. An interactive summary of the New Media &amp; Society paper.">
+<meta name="keywords" content="Tor, Tor network, Dark Web, online anonymity, censorship circumvention, internet freedom, Google Trends, knowledge accumulation, innovation-decision process, diffusion of innovations, New Media & Society, mixed-effects models">
+<meta name="author" content="Zhicong Chen, Eric Jardine, Xiao Fan Liu, Jonathan J. H. Zhu">
+<meta name="theme-color" content="#0b0a0f">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://zhicongchen.github.io/seeking-anonymity-on-the-internet/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quattrocento+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0a0f'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23a99cf6' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23a99cf6' stroke-width='3' opacity='.7'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23a99cf6'/%3E%3C/svg%3E">
+
+<!-- Open Graph / social previews -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Seeking Anonymity on the Internet">
+<meta property="og:title" content="Seeking Anonymity on the Internet: How people learn to use Tor, in 247 countries">
+<meta property="og:description" content="Tor is searched in less free countries to get around censorship, and used for Dark Web activity in more free ones. New Media &amp; Society (2024).">
+<meta property="og:url" content="https://zhicongchen.github.io/seeking-anonymity-on-the-internet/">
+<meta property="article:published_time" content="2022-01-30">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Seeking Anonymity on the Internet: How people learn to use Tor">
+<meta name="twitter:description" content="Censorship drives Tor searches in less free countries; the Dark Web drives Tor usage in free ones. 247 countries, 2013–2017. New Media &amp; Society (2024).">
+
+<!-- Google Scholar -->
+<meta name="citation_title" content="Seeking anonymity on the Internet: The knowledge accumulation process and global usage of the Tor network">
+<meta name="citation_author" content="Chen, Zhicong">
+<meta name="citation_author" content="Jardine, Eric">
+<meta name="citation_author" content="Liu, Xiao Fan">
+<meta name="citation_author" content="Zhu, Jonathan J. H.">
+<meta name="citation_journal_title" content="New Media &amp; Society">
+<meta name="citation_publisher" content="SAGE Publications">
+<meta name="citation_publication_date" content="2024/02">
+<meta name="citation_online_date" content="2022/01/30">
+<meta name="citation_volume" content="26">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="1074">
+<meta name="citation_lastpage" content="1095">
+<meta name="citation_doi" content="10.1177/14614448211072201">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "Seeking anonymity on the Internet: The knowledge accumulation process and global usage of the Tor network",
+  "name": "Seeking anonymity on the Internet: The knowledge accumulation process and global usage of the Tor network",
+  "author": [
+    {"@type": "Person", "name": "Zhicong Chen", "url": "https://zhicongchen.github.io/"},
+    {"@type": "Person", "name": "Eric Jardine"},
+    {"@type": "Person", "name": "Xiao Fan Liu"},
+    {"@type": "Person", "name": "Jonathan J. H. Zhu"}
+  ],
+  "datePublished": "2022-01-30",
+  "isPartOf": {
+    "@type": "PublicationIssue",
+    "issueNumber": "2",
+    "datePublished": "2024-02",
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "volumeNumber": "26",
+      "isPartOf": {"@type": "Periodical", "name": "New Media & Society", "issn": "1461-4448", "publisher": {"@type": "Organization", "name": "SAGE Publications"}}
+    }
+  },
+  "pageStart": "1074",
+  "pageEnd": "1095",
+  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1177/14614448211072201"},
+  "sameAs": "https://doi.org/10.1177/14614448211072201",
+  "keywords": ["Tor", "Dark Web", "Online anonymity", "Knowledge accumulation process", "Innovation-decision process"],
+  "abstract": "The Onion Router (Tor) network is one of the most prominent technologies for accessing online resources while preserving anonymity. Using country-level panel data, this study examines the knowledge accumulation process through which motivated users eventually employ Tor. The results suggest that Tor is often searched in less free countries for censorship circumvention, while it is employed for Dark Web activities in more free countries. There is also an indirect relationship between being aware of the technology and its usage through how-to knowledge accumulation."
+}
+</script>
+
+<style>
+:root{
+  --bg:#0b0a0f; --bg-2:#0f0d15; --surface:#15131c; --surface-2:#1b1924; --surface-3:#23202e;
+  --line:rgba(255,255,255,.08); --line-2:rgba(255,255,255,.14);
+  --ink:#efedf5; --ink-2:#a9a5b8; --ink-3:#7c788e;
+  --accent:#a99cf6; --accent-2:#9887ef; --accent-wash:rgba(152,135,239,.13);
+  --F:#338ced; --PF:#e76624; --NF:#00a888; --NR:#5f5b6b;
+  --good:#53c556;
+  --grid:#2a2833; --axis:#4a4754;
+  /* same type as zhicongchen.github.io */
+  --sans:"Quattrocento Sans","Segoe UI",Helvetica,Arial,sans-serif;
+  --serif:var(--sans);
+  --mono:var(--sans);
+  --code:ui-monospace,"Cascadia Code","SF Mono",Menlo,Consolas,monospace;
+  --max:1160px; --r:16px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(1100px 620px at 78% -8%,rgba(152,135,239,.16),transparent 62%),
+             radial-gradient(800px 500px at -10% 18%,rgba(51,140,237,.07),transparent 60%)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#c9c0ff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:#120f1d;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:12px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,10,15,.78);backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;letter-spacing:.01em;white-space:nowrap}
+.brand svg{flex:none}
+.nav-links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-links a{color:var(--ink-2);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.nav-links a:hover{color:var(--ink);background:var(--surface-2)}
+.nav-links a.active{color:var(--ink);background:var(--accent-wash)}
+.gh-btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;border:1px solid var(--line-2);padding:7px 12px;border-radius:10px;white-space:nowrap}
+.gh-btn:hover{background:var(--surface-2);color:var(--ink)}
+@media (max-width:860px){.nav-links{display:none}.brand span{display:none}.nav .wrap{justify-content:space-between}}
+
+/* ---------- hero ---------- */
+.hero{padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;font:500 12.5px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-2);background:var(--surface);border-radius:999px;padding:7px 12px;color:var(--ink-2);font:500 12.5px/1 var(--mono);letter-spacing:.04em;text-transform:none}
+.pill b{color:var(--ink);font-weight:600}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 0 3px rgba(83,197,86,.18)}
+h1{font:300 clamp(40px,5.6vw,68px)/1.02 var(--sans);letter-spacing:-.03em;margin:22px 0 14px;text-wrap:balance}
+h1 em{font-style:italic;font-weight:400;color:var(--accent)}
+.subtitle{font:400 clamp(19px,2.1vw,24px)/1.35 var(--sans);letter-spacing:-.01em;color:var(--ink-2);margin:0 0 22px;text-wrap:balance}
+.authors{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 22px;padding:0;list-style:none;font-size:15.5px}
+.authors li{color:var(--ink)}
+.authors a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-2)}
+.authors a:hover{border-color:var(--accent)}
+.authors sup{color:var(--accent);font-size:11px;margin-left:1px}
+.lede{color:var(--ink-2);font-size:17.5px;max-width:62ch;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;font:600 15px/1 var(--sans);padding:13px 18px;border-radius:12px;text-decoration:none;border:1px solid var(--line-2);color:var(--ink);background:var(--surface);cursor:pointer;transition:transform .15s ease,background .15s ease,border-color .15s ease}
+.btn:hover{transform:translateY(-1px);background:var(--surface-2);color:var(--ink);border-color:rgba(255,255,255,.22)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#14101f}
+.btn.primary:hover{background:#bcb2ff;color:#14101f}
+.btn svg{flex:none}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:22px;font-size:13.5px;color:var(--ink-3)}
+.share a,.share button{color:var(--ink-2);font:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
+.share a:hover,.share button:hover{color:var(--ink)}
+.onion{position:relative;aspect-ratio:1;max-width:460px;width:100%;justify-self:center}
+.onion svg{width:100%;height:100%;overflow:visible}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
+.spin.rev{animation-direction:reverse;animation-duration:90s}
+.spin.fast{animation-duration:38s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.onion-cap{font:500 12.5px/1.5 var(--mono);color:var(--ink-3);text-align:center;margin-top:10px;letter-spacing:.02em}
+@media (max-width:900px){.hero{padding-top:44px}.hero-grid{grid-template-columns:1fr}.onion{max-width:340px}}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin:28px 0 0}
+.stat{background:var(--surface);padding:22px 20px}
+.stat .n{font:600 32px/1.1 var(--sans);letter-spacing:-.02em;color:var(--ink)}
+.stat .l{color:var(--ink-2);font-size:13.5px;margin-top:6px;line-height:1.4}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.stat:last-child{grid-column:span 2}}
+
+/* ---------- sections ---------- */
+section{padding:88px 0 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.kicker{font:700 12.2px/1 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:22px;height:1px;background:var(--accent)}
+h2{font:400 clamp(32px,4vw,50px)/1.05 var(--sans);letter-spacing:-.025em;margin:14px 0 14px;text-wrap:balance}
+h3{font:400 23px/1.15 var(--sans);margin:0 0 8px;letter-spacing:-.015em}
+.sec-head p{color:var(--ink-2);font-size:17px;margin:0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.muted{color:var(--ink-2)}
+.small{font-size:13.5px;color:var(--ink-3);line-height:1.55}
+
+/* question */
+.question{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+.question .prose p{color:var(--ink-2);margin:0 0 14px;font-size:16.5px}
+.question .prose p strong{color:var(--ink);font-weight:600}
+.rq{padding:30px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(160deg,rgba(152,135,239,.14),rgba(152,135,239,.03) 60%),var(--surface);border-color:rgba(169,156,246,.28)}
+.rq .label{font:500 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.rq blockquote{margin:0;font:400 clamp(23px,2.5vw,30px)/1.2 var(--sans);letter-spacing:-.015em;text-wrap:balance}
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.dual div{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(0,0,0,.18)}
+.dual b{display:block;font-size:14px;margin-bottom:2px}
+.dual span{font-size:13.5px;color:var(--ink-2);line-height:1.45;display:block}
+@media (max-width:860px){.question{grid-template-columns:1fr}}
+
+/* findings */
+.findings{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.finding{padding:28px 28px 24px;position:relative;overflow:hidden;transition:border-color .2s ease,transform .2s ease}
+.finding:hover{border-color:var(--line-2);transform:translateY(-2px)}
+.finding .num{font:500 12.5px/1 var(--mono);color:var(--ink-3);letter-spacing:.08em}
+.finding h3{margin:14px 0 10px;font-size:24px}
+.finding p{color:var(--ink-2);margin:0 0 18px;font-size:15.5px}
+.chip{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 12px;font:500 13px/1.2 var(--sans);background:var(--surface-3);color:var(--ink);border:1px solid var(--line)}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:760px){.findings{grid-template-columns:1fr}}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.stage{padding:22px 20px 20px;position:relative;display:flex;flex-direction:column}
+.stage:not(:last-child)::after{content:"";position:absolute;right:-12px;top:44px;width:10px;height:10px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg);z-index:2}
+.stage .step{font:500 12px/1 var(--mono);letter-spacing:.08em;color:var(--accent);text-transform:uppercase}
+.stage h3{margin:12px 0 6px;font-size:21px}
+.stage .what{color:var(--ink-2);font-size:14.5px;margin:0 0 16px;line-height:1.5}
+.stage .src{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
+.stage .src b{color:var(--ink-2);font-weight:600}
+.topic-group{margin-bottom:12px}
+.topic-group .gl{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:8px}
+.topic-group .gl svg{color:var(--accent)}
+.topics{display:flex;flex-wrap:wrap;gap:6px}
+.topics span{font-size:12.5px;padding:4px 9px;border-radius:7px;background:var(--surface-3);color:var(--ink-2);border:1px solid var(--line)}
+.stage.core{background:linear-gradient(170deg,rgba(152,135,239,.16),rgba(152,135,239,.02) 70%),var(--surface);border-color:rgba(169,156,246,.3)}
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.method .card{padding:18px 20px}
+.method b{display:block;font-size:14.5px;margin-bottom:4px}
+.method span{color:var(--ink-2);font-size:14px;line-height:1.5;display:block}
+@media (max-width:980px){.process{grid-template-columns:1fr 1fr}.stage:nth-child(2)::after{display:none}}
+@media (max-width:620px){.process,.method{grid-template-columns:1fr}.stage::after{display:none}}
+
+/* path model */
+.model{display:grid;grid-template-columns:1fr;gap:16px;align-items:start}
+.diagram{padding:22px 26px 12px;overflow-x:auto}
+.diagram > svg{width:100%;min-width:680px;max-width:1040px;height:auto;display:block;margin:0 auto}
+.node rect{fill:var(--surface-2);stroke:var(--line-2);stroke-width:1.2;transition:stroke .2s ease,fill .2s ease}
+.node .t1{fill:var(--ink);font:600 16.5px var(--sans)}
+.node .t2{fill:var(--ink-3);font:500 12.5px var(--mono);letter-spacing:.02em}
+.node.on rect{stroke:var(--accent);fill:#211d31}
+.edge{cursor:pointer}
+.edge .ln{fill:none;stroke:#cfc9de;stroke-width:2;stroke-linecap:round;transition:stroke .2s ease,opacity .2s ease,stroke-width .2s ease}
+.edge.ns .ln{stroke:#6e6a7e;stroke-dasharray:6 6}
+.edge .hit{fill:none;stroke:transparent;stroke-width:22}
+.edge .pill-bg{fill:var(--surface);stroke:var(--line-2);transition:stroke .2s ease}
+.edge .pill-t{fill:var(--ink);font:600 13px var(--sans);font-variant-numeric:tabular-nums}
+.edge.ns .pill-t{fill:var(--ink-3)}
+.dim .edge .ln,.dim .edge .pill{opacity:.22}
+.dim .edge.on .ln,.dim .edge.on .pill{opacity:1}
+.edge.on .ln{stroke:var(--accent);stroke-width:3}
+.edge.on .pill-bg{stroke:var(--accent)}
+.legend-row{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;color:var(--ink-2);padding:6px 4px 6px}
+.legend-row span{display:inline-flex;align-items:center;gap:8px}
+.detail{padding:26px 28px;display:grid;grid-template-columns:1.1fr 1fr;gap:12px 40px;align-items:start}
+.detail .d-main{min-width:0}
+.detail .d-side{min-width:0}
+.detail .hyps{margin-top:0}
+.detail .hid{font:600 13px/1 var(--mono);color:var(--accent);letter-spacing:.04em}
+.detail h3{margin:10px 0 8px}
+.detail .claim{color:var(--ink-2);font-size:15px;margin:0 0 16px}
+.detail .est{font:600 15px/1.45 var(--sans);font-variant-numeric:tabular-nums;background:var(--surface-3);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
+.detail .est small{display:block;font-weight:400;color:var(--ink-2);font-size:13px;margin-top:4px}
+.verdict{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px}
+.verdict.yes svg{color:var(--good)}
+.verdict.no{color:var(--ink-2)}
+.verdict.no svg{color:var(--ink-3)}
+.hyps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.hyp{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--surface-2);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:9px 11px;font:600 13.5px/1 var(--mono);cursor:pointer;transition:border-color .15s ease,background .15s ease}
+.hyp:hover{border-color:var(--line-2)}
+.hyp[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-wash)}
+.hyp svg{flex:none}
+.hyp.yes svg{color:var(--good)}
+.hyp.no{color:var(--ink-2)}
+.hyp.no svg{color:var(--ink-3)}
+.tally{display:flex;align-items:baseline;gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.tally b{font:600 28px/1 var(--sans);white-space:nowrap}
+.tally span{color:var(--ink-2);font-size:14px}
+.d-side .lab{font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:2px 0 12px}
+@media (max-width:860px){.detail{grid-template-columns:1fr}}
+
+/* charts */
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chart-card{padding:22px 22px 14px;min-width:0}
+.chart-card h3{font-size:19px;margin-bottom:4px}
+.chart-card .sub{color:var(--ink-2);font-size:14.5px;margin:0 0 12px;line-height:1.5}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink-2);margin:0 0 10px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.key{display:inline-block;width:16px;height:2px;border-radius:2px}
+.key.sw{width:10px;height:10px;border-radius:3px}
+.chart{position:relative;width:100%}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart svg:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.ax text{fill:var(--ink-3);font:12px var(--sans);font-variant-numeric:tabular-nums}
+.ax .title{fill:var(--ink-2);font-size:12.5px}
+.tip{position:absolute;pointer-events:none;background:#0f0d15;border:1px solid var(--line-2);border-radius:10px;padding:9px 11px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.45);min-width:150px;opacity:0;transition:opacity .12s ease;z-index:5}
+.tip.show{opacity:1}
+.tip .th{color:var(--ink-2);font-size:12px;margin-bottom:6px}
+.tip .row{display:flex;align-items:center;gap:8px;line-height:1.5}
+.tip .row b{font-weight:650;color:var(--ink);font-variant-numeric:tabular-nums}
+.tip .row span{color:var(--ink-2)}
+.tip .row em{font-style:normal;color:var(--ink-3);font-size:12px;margin-left:auto;padding-left:8px}
+.trend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trend-grid .chart-card{padding:18px 16px 10px}
+.trend-grid h3{font:600 15px/1.3 var(--sans);margin:0 0 2px}
+.trend-grid .sub{font-size:12.5px;margin-bottom:6px;color:var(--ink-3)}
+.shared-legend{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 14px;font-size:13.5px;color:var(--ink-2)}
+.shared-legend span{display:inline-flex;align-items:center;gap:8px}
+details.data{margin-top:8px;border-top:1px solid var(--line);padding-top:8px}
+details.data summary{cursor:pointer;color:var(--ink-3);font-size:12.5px;list-style:none;display:inline-flex;align-items:center;gap:6px}
+details.data summary::-webkit-details-marker{display:none}
+details.data summary::before{content:"+";font:600 13px var(--mono);color:var(--accent)}
+details.data[open] summary::before{content:"−"}
+details.data summary:hover{color:var(--ink)}
+table.dt{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px;font-variant-numeric:tabular-nums}
+table.dt th,table.dt td{text-align:right;padding:4px 6px;border-bottom:1px solid var(--line)}
+table.dt th:first-child,table.dt td:first-child{text-align:left}
+table.dt th{color:var(--ink-2);font-weight:600}
+table.dt td{color:var(--ink-2)}
+.note{margin-top:14px}
+@media (max-width:1040px){.trend-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.chart-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.trend-grid{grid-template-columns:1fr}}
+
+/* explorer */
+.share-bar{padding:22px 22px 18px;margin:16px 0}
+.share-bar h3{font:600 16px/1.3 var(--sans);margin:0 0 4px}
+.stack{display:flex;height:34px;gap:2px;margin:14px 0 10px;border-radius:8px;overflow:hidden}
+.stack div{position:relative;min-width:2px;display:flex;align-items:center;padding:0 10px;font:600 13px/1 var(--sans);color:#fff;white-space:nowrap;overflow:visible}
+.stack div span{font-variant-numeric:tabular-nums}
+.stack-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2)}
+.stack-legend span{display:inline-flex;align-items:center;gap:7px}
+.stack-legend b{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.explorer{padding:20px 22px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:14px}
+.seg{display:inline-flex;background:var(--bg-2);border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px;flex-wrap:wrap}
+.seg button{font:500 13.5px/1 var(--sans);color:var(--ink-2);background:none;border:0;border-radius:8px;padding:8px 11px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--surface-3);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2)}
+.seg i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.search{flex:1 1 180px;min-width:160px;position:relative}
+.search input{width:100%;font:15px var(--sans);color:var(--ink);background:var(--bg-2);border:1px solid var(--line);border-radius:11px;padding:9px 12px 9px 34px}
+.search input::placeholder{color:var(--ink-3)}
+.search input:focus{outline:none;border-color:var(--accent)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--ink-3)}
+.ex-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--ink-3);font-size:13px;margin:4px 0 8px}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:34px minmax(110px,220px) 1fr;align-items:center;gap:12px;padding:6px 6px;border-radius:8px}
+.rows li:hover{background:var(--surface-2)}
+.rows .rk{color:var(--ink-3);font:500 12.5px var(--mono);text-align:right}
+.rows .nm{font-size:14.5px;display:flex;align-items:center;gap:8px;min-width:0}
+.rows .nm span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tag{flex:none;font:600 10.5px/1 var(--mono);letter-spacing:.04em;color:var(--ink-2);border:1px solid var(--line-2);border-radius:5px;padding:3px 5px;display:inline-flex;align-items:center;gap:5px}
+.tag i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.track{display:flex;align-items:center;gap:10px;min-width:0}
+.bar{height:12px;border-radius:0 4px 4px 0;min-width:2px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+.val{font:600 13px var(--sans);font-variant-numeric:tabular-nums;color:var(--ink);white-space:nowrap}
+.empty{color:var(--ink-3);padding:18px 6px;font-size:14px}
+.more{margin-top:12px}
+@media (max-width:620px){.rows li{grid-template-columns:26px 1fr;}.rows .track{grid-column:2}}
+
+/* caveat */
+.caveat{margin-top:16px;padding:18px 20px;border-left:3px solid var(--accent)}
+.caveat b{display:block;margin-bottom:4px}
+.caveat p{margin:0;color:var(--ink-2);font-size:14.5px}
+
+/* code-style boxes (citation) */
+.codebox{position:relative;overflow:hidden}
+.codebox .bar-top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);font:700 12px var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3)}
+pre{margin:0;padding:16px 18px;overflow-x:auto;font:13px/1.65 var(--code);color:#ddd8ea;tab-size:2}
+
+/* cite */
+.cite{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cite .card{display:flex;flex-direction:column}
+.cite .apa{padding:22px;font:400 16px/1.65 var(--serif);color:var(--ink);margin:0}
+.copy{background:var(--surface-3);border:1px solid var(--line-2);color:var(--ink);font:600 12.5px var(--sans);border-radius:8px;padding:6px 10px;cursor:pointer}
+.copy:hover{background:var(--surface-2)}
+.copy.ok{color:var(--good);border-color:rgba(83,197,86,.4)}
+@media (max-width:900px){.cite{grid-template-columns:1fr}}
+.star{margin-top:16px;padding:26px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(120deg,rgba(152,135,239,.16),rgba(51,140,237,.06)),var(--surface);border-color:rgba(169,156,246,.28)}
+.star h3{margin:0 0 4px}
+.star p{margin:0;color:var(--ink-2)}
+
+footer{margin-top:96px;border-top:1px solid var(--line);padding:36px 0 48px;color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:var(--ink-2)}
+footer p{margin:0 0 6px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- reusable icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4.8 8.2l2.1 2.1 4.3-4.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.6 5.6l4.8 4.8M10.4 5.6l-4.8 4.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 16 16"><path d="M4 1.5h5.2L12.5 4.8V14a.5.5 0 01-.5.5H4a.5.5 0 01-.5-.5V2a.5.5 0 01.5-.5z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 1.7V5h3.3M5.6 8h4.8M5.6 10.6h4.8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 16 16"><path d="M3 9.5C3 6.5 4.6 4.6 7 4v1.6C5.7 6.1 5 7 5 8.2h2V12H3V9.5zm6 0C9 6.5 10.6 4.6 13 4v1.6c-1.3.5-2 1.4-2 2.6h2V12H9V9.5z" fill="currentColor"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 16 16"><path d="M8 1.5l5 2v4.2c0 3.1-2.1 5.6-5 6.8-2.9-1.2-5-3.7-5-6.8V3.5l5-2z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 16 16"><rect x="1.8" y="5.4" width="12.4" height="5.2" rx="2.6" transform="rotate(-38 8 8)" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M6.1 5.6l3.8 4.8" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-onion" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6.4" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="8" r="3.9" fill="none" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="8" r="1.5" fill="currentColor"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Seeking Anonymity on the Internet, back to top">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="11.5" fill="none" stroke="#a99cf6" stroke-width="1.6"/><circle cx="13" cy="13" r="7.5" fill="none" stroke="#a99cf6" stroke-width="1.6" opacity=".65"/><circle cx="13" cy="13" r="3.2" fill="#a99cf6"/></svg>
+      <span>Seeking Anonymity</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#findings">Findings</a>
+      <a href="#process">Process</a>
+      <a href="#model">Model</a>
+      <a href="#freedom">Freedom</a>
+      <a href="#explore">Explore</a>
+      <a href="#cite">Cite</a>
+    </nav>
+    <a class="gh-btn js-repo" href="https://github.com/zhicongchen/seeking-anonymity-on-the-internet"><svg width="16" height="16" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a>
+  </div>
+</header>
+
+<main id="main">
+<!-- ================= HERO ================= -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">
+        <span class="pill"><span class="dot" aria-hidden="true"></span><b>New Media &amp; Society</b> · 2024 · 26(2)</span>
+      </div>
+      <h1>Seeking <em>Anonymity</em> on the Internet</h1>
+      <p class="subtitle">The knowledge accumulation process and global usage of the Tor network</p>
+      <ul class="authors" aria-label="Authors">
+        <li><a href="https://zhicongchen.github.io/">Zhicong Chen</a></li>
+        <li>Eric Jardine</li>
+        <li>Xiao Fan Liu<sup title="Corresponding author">*</sup></li>
+        <li>Jonathan J. H. Zhu</li>
+      </ul>
+      <p class="lede">Tor is a dual-use technology: a shield against surveillance and censorship, and the gateway to the Dark Web. Before anyone uses it, they have to learn that it exists and how it works. Using Google search data from 247 countries and territories (2013–2017), this study follows that learning process and links it to how many people actually connect to Tor each day.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://journals.sagepub.com/doi/abs/10.1177/14614448211072201"><svg width="17" height="17" aria-hidden="true"><use href="#i-doc"/></svg>Read the paper</a>
+        <a class="btn" href="#findings"><svg width="17" height="17" aria-hidden="true"><use href="#i-onion"/></svg>Key findings</a>
+        <a class="btn" href="#cite"><svg width="17" height="17" aria-hidden="true"><use href="#i-quote"/></svg>Cite</a>
+      </div>
+      <div class="share" aria-label="Share this page">
+        <span>Share:</span>
+        <a id="share-x" href="https://x.com/intent/post" target="_blank" rel="noopener">X / Twitter</a>
+        <a id="share-li" href="https://www.linkedin.com/sharing/share-offsite/" target="_blank" rel="noopener">LinkedIn</a>
+        <a id="share-bs" href="https://bsky.app/intent/compose" target="_blank" rel="noopener">Bluesky</a>
+        <button type="button" id="share-copy">Copy link</button>
+      </div>
+    </div>
+
+    <figure class="onion" aria-label="Diagram: four layers from motivation to Tor use">
+      <svg viewBox="0 0 440 440" role="img" aria-labelledby="onion-title">
+        <title id="onion-title">Like onion routing, the path to Tor use has layers: motivation, awareness-knowledge, how-to knowledge, and eventual use at the core.</title>
+        <defs>
+          <radialGradient id="g-core" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#cfc6ff"/><stop offset=".55" stop-color="#9887ef"/><stop offset="1" stop-color="#5b4bc4"/></radialGradient>
+          <radialGradient id="g-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9887ef" stop-opacity=".5"/><stop offset="1" stop-color="#9887ef" stop-opacity="0"/></radialGradient>
+          <path id="arc4" d="M42 220 A178 178 0 0 1 398 220"/>
+          <path id="arc3" d="M90 220 A130 130 0 0 1 350 220"/>
+          <path id="arc2" d="M136 220 A84 84 0 0 1 304 220"/>
+        </defs>
+        <circle cx="220" cy="220" r="205" fill="rgba(152,135,239,.035)" stroke="rgba(169,156,246,.28)" stroke-width="1"/>
+        <circle cx="220" cy="220" r="155" fill="rgba(152,135,239,.05)" stroke="rgba(169,156,246,.36)" stroke-width="1"/>
+        <circle cx="220" cy="220" r="108" fill="rgba(152,135,239,.07)" stroke="rgba(169,156,246,.46)" stroke-width="1"/>
+        <circle cx="220" cy="220" r="110" fill="url(#g-glow)"/>
+        <g class="spin"><circle cx="220" cy="220" r="180" fill="none" stroke="rgba(169,156,246,.35)" stroke-width="1" stroke-dasharray="2 9"/><circle cx="220" cy="40" r="4" fill="#a99cf6"/></g>
+        <g class="spin rev"><circle cx="220" cy="220" r="132" fill="none" stroke="rgba(169,156,246,.4)" stroke-width="1" stroke-dasharray="2 8"/><circle cx="352" cy="220" r="3.5" fill="#cfc6ff"/></g>
+        <g class="spin fast"><circle cx="220" cy="220" r="86" fill="none" stroke="rgba(169,156,246,.5)" stroke-width="1" stroke-dasharray="2 7"/><circle cx="220" cy="306" r="3" fill="#fff"/></g>
+        <text font-family="'Quattrocento Sans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="12.5" letter-spacing="3" fill="#a9a5b8"><textPath href="#arc4" startOffset="50%" text-anchor="middle">1 · MOTIVATION</textPath></text>
+        <text font-family="'Quattrocento Sans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="12.5" letter-spacing="3" fill="#c3bed2"><textPath href="#arc3" startOffset="50%" text-anchor="middle">2 · AWARENESS</textPath></text>
+        <text font-family="'Quattrocento Sans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="12" letter-spacing="2.5" fill="#dcd8e8"><textPath href="#arc2" startOffset="50%" text-anchor="middle">3 · HOW-TO</textPath></text>
+        <circle cx="220" cy="220" r="52" fill="url(#g-core)"/>
+        <text x="220" y="216" text-anchor="middle" font-family="'Quattrocento Sans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="11" letter-spacing="2" fill="#1b1530">4</text>
+        <text x="220" y="234" text-anchor="middle" font-family="'Quattrocento Sans','Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="16" letter-spacing="1.5" fill="#14101f">USE</text>
+      </svg>
+      <figcaption class="onion-cap">Tor wraps traffic in layers.<br>Users reach it through layers of knowledge.</figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><div class="n">247</div><div class="l">countries &amp; territories in the panel</div></div>
+      <div class="stat" role="listitem"><div class="n">1,214</div><div class="l">country-years, 2013–2017</div></div>
+      <div class="stat" role="listitem"><div class="n">15</div><div class="l">Google Trends search topics</div></div>
+      <div class="stat" role="listitem"><div class="n" id="stat-daily">2.1M</div><div class="l">daily Tor clients worldwide (country average, 2013–17)</div></div>
+      <div class="stat" role="listitem"><div class="n">9 / 11</div><div class="l">hypotheses supported</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= QUESTION ================= -->
+<section id="question" aria-labelledby="q-h">
+  <div class="wrap">
+    <div class="question">
+      <div class="prose reveal">
+        <div class="kicker">The question</div>
+        <h2 id="q-h">What happens <em>before</em> someone uses Tor?</h2>
+        <p>Research on Tor and the Dark Web has mostly studied what happens <strong>after</strong> people adopt it: the communities on hidden services, what content is legal or illicit, and how cryptomarkets survive police crackdowns. Much less is known about how ordinary users come to know the technology and eventually use it.</p>
+        <p>Drawing on Rogers’ <strong>innovation-decision process</strong>, we model Tor adoption as knowledge accumulation: people are <strong>motivated</strong> by their context, gain <strong>awareness-knowledge</strong> (what Tor is) and <strong>how-to knowledge</strong> (how to use it), and only then become <strong>users</strong>. Google searches give an unobtrusive, worldwide record of that active knowledge seeking.</p>
+      </div>
+      <div class="card rq reveal">
+        <div class="label">Research question</div>
+        <blockquote>Does a knowledge accumulation process precede the usage of the Tor network?</blockquote>
+        <div class="dual">
+          <div><b>Surface Web</b><span>Browsing the regular web while evading surveillance and censorship.</span></div>
+          <div><b>Dark Web</b><span>Onion services reachable only inside Tor, including drug cryptomarkets.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FINDINGS ================= -->
+<section id="findings" aria-labelledby="f-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Key findings</div>
+      <h2 id="f-h">Why people learn Tor depends on how free their country is</h2>
+      <p>Linear mixed-effects models on 870 country-years from 177 countries with complete data, controlling for internet penetration, population, economic openness and year.</p>
+    </div>
+    <div class="findings">
+      <article class="card finding reveal">
+        <div class="num">01</div>
+        <h3>Digital rights matter more than drug markets</h3>
+        <p>Both kinds of awareness predict daily Tor usage, but searches about surveillance, censorship and privacy predict it more strongly than searches about drugs and the Dark Web. This fits earlier evidence that most Tor traffic is ordinary web browsing.</p>
+        <div class="chips"><span class="chip">Digital rights → usage <b>B = 0.048</b></span><span class="chip">Drug markets → usage <b>B = 0.040</b></span></div>
+      </article>
+      <article class="card finding reveal">
+        <div class="num">02</div>
+        <h3>In less free countries, censorship drives the search</h3>
+        <p>Where freedom is scarce, digital-rights searches are much more tightly linked to searches for Tor, Tails and PGP. People there look up Tor to get around censorship.</p>
+        <div class="chips"><span class="chip"><i style="background:var(--NF)"></i>Steepest in not-free countries</span><span class="chip">Free vs not free <b>−0.031*</b></span></div>
+      </article>
+      <article class="card finding reveal">
+        <div class="num">03</div>
+        <h3>In free countries, the Dark Web drives the use</h3>
+        <p>Drug-market searches go with <em>more</em> daily Tor usage in free countries but <em>less</em> in not-free ones, where information frictions and legal risk may deter would-be users.</p>
+        <div class="chips"><span class="chip"><i style="background:var(--F)"></i>Interaction, free countries <b>+0.091*</b></span><span class="chip"><i style="background:var(--NF)"></i>Not-free slope <b>−0.045</b></span></div>
+      </article>
+      <article class="card finding reveal">
+        <div class="num">04</div>
+        <h3>Learning how links knowing about and using</h3>
+        <p>Awareness also works indirectly, through how-to searches: knowing Tor exists leads people to look up how to use it, which goes with more usage. The indirect effect is significant but small, so most of the link is direct.</p>
+        <div class="chips"><span class="chip">Indirect effects <b>0.004</b> and <b>0.001</b>, p &lt; .001</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section id="process" aria-labelledby="p-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">The knowledge accumulation process</div>
+      <h2 id="p-h">From motivation to use, measured in four stages</h2>
+      <p>Each stage is operationalized with country-year data. Search topics in Google Trends bundle related terms across languages (for example, “censorship”, <i>censura</i>, <i>цензуры</i>, <i>審査</i>).</p>
+    </div>
+    <div class="process">
+      <div class="card stage reveal">
+        <div class="step">Stage 1</div>
+        <h3>Motivation</h3>
+        <p class="what">Contextual factors that create a need for anonymity.</p>
+        <div class="topics"><span>Level of freedom</span><span>Internet penetration</span><span>Population (log)</span><span>Economic openness</span></div>
+        <div class="src"><b>Sources:</b> Freedom House; World Bank WDI</div>
+      </div>
+      <div class="card stage reveal">
+        <div class="step">Stage 2</div>
+        <h3>Awareness-knowledge</h3>
+        <p class="what">What Tor is, and what it is good for.</p>
+        <div class="topic-group">
+          <div class="gl"><svg width="15" height="15" aria-hidden="true"><use href="#i-shield"/></svg>Digital rights</div>
+          <div class="topics"><span>Surveillance</span><span>Censorship</span><span>Privacy</span><span>Private browsing</span><span>Data breach</span></div>
+        </div>
+        <div class="topic-group">
+          <div class="gl"><svg width="15" height="15" aria-hidden="true"><use href="#i-pill"/></svg>Drug markets</div>
+          <div class="topics"><span>Dark Web</span><span>Deep Web</span><span>Silk Road</span><span>Heroin</span><span>THC</span><span>MDMA</span><span>Cocaine</span></div>
+        </div>
+        <div class="src"><b>Source:</b> Google Trends search topics</div>
+      </div>
+      <div class="card stage reveal">
+        <div class="step">Stage 3</div>
+        <h3>How-to knowledge</h3>
+        <p class="what">How to find, install and use Tor safely, together with its companion tools.</p>
+        <div class="topic-group">
+          <div class="gl"><svg width="15" height="15" aria-hidden="true"><use href="#i-onion"/></svg>Tor-related</div>
+          <div class="topics"><span>Tor</span><span>Tails</span><span>PGP</span></div>
+        </div>
+        <div class="src"><b>Source:</b> Google Trends search topics</div>
+      </div>
+      <div class="card stage core reveal">
+        <div class="step">Stage 4</div>
+        <h3>Eventual use</h3>
+        <p class="what">Average daily Tor clients per country-year, relay and bridge users combined. Bridges are unlisted entry points for users in censored networks.</p>
+        <div class="topics"><span>Relay users</span><span>Bridge users</span></div>
+        <div class="src"><b>Source:</b> <a href="https://metrics.torproject.org/">Tor Metrics</a> (client sessions, not unique people)</div>
+      </div>
+    </div>
+    <div class="method">
+      <div class="card reveal"><b>Panel design</b><span>Unbalanced country-year panel, 2013–2017. Yearly units capture macro-level patterns and smooth out short-term shocks such as blocking events.</span></div>
+      <div class="card reveal"><b>Mixed-effects models</b><span>Random intercepts for countries plus country-level controls. Outcomes are logged because usage is highly skewed.</span></div>
+      <div class="card reveal"><b>Mediation &amp; moderation</b><span>Indirect paths tested with causal mediation analysis; level of freedom interacts with each awareness cluster.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MODEL ================= -->
+<section id="model" aria-labelledby="m-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Hypotheses &amp; results</div>
+      <h2 id="m-h">The path model, path by path</h2>
+      <p>Hover or tap a path, or pick a hypothesis below, to see its estimate. Solid paths are significant; dashed paths are not.</p>
+    </div>
+    <div class="model">
+      <div class="card diagram reveal">
+        <svg id="path-svg" viewBox="0 0 1000 560" role="group" aria-label="Path diagram of the knowledge accumulation model">
+          <defs>
+            <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#cfc9de"/></marker>
+            <marker id="ah-ns" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6e6a7e"/></marker>
+            <marker id="ah-on" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a99cf6"/></marker>
+          </defs>
+          <g id="edges">
+            <!-- direct effects -->
+            <g class="edge" data-e="e4" tabindex="-1"><path class="hit" d="M262 58L768 230"/><path class="ln" d="M262 58L768 230"/><g class="pill" transform="translate(650 190)"><rect class="pill-bg" x="-40" y="-13" width="80" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">0.048***</text></g></g>
+            <g class="edge" data-e="e5" tabindex="-1"><path class="hit" d="M262 502L768 330"/><path class="ln" d="M262 502L768 330"/><g class="pill" transform="translate(650 370)"><rect class="pill-bg" x="-40" y="-13" width="80" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">0.040***</text></g></g>
+            <g class="edge" data-e="e1" tabindex="-1"><path class="hit" d="M262 106L418 230"/><path class="ln" d="M262 106L418 230"/><g class="pill" transform="translate(309 143)"><rect class="pill-bg" x="-40" y="-13" width="80" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">0.024***</text></g></g>
+            <g class="edge" data-e="e2" tabindex="-1"><path class="hit" d="M262 454L418 330"/><path class="ln" d="M262 454L418 330"/><g class="pill" transform="translate(309 417)"><rect class="pill-bg" x="-40" y="-13" width="80" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">0.031***</text></g></g>
+            <g class="edge" data-e="e3" tabindex="-1"><path class="hit" d="M627 280L758 280"/><path class="ln" d="M627 280L758 280"/><g class="pill" transform="translate(692 280)"><rect class="pill-bg" x="-40" y="-13" width="80" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">0.034***</text></g></g>
+            <!-- moderation by level of freedom -->
+            <g class="edge" data-e="m1" tabindex="-1"><path class="hit" d="M262 262L359 183"/><path class="ln" d="M262 262L359 183"/><g class="pill" transform="translate(301 230)"><rect class="pill-bg" x="-18" y="-13" width="36" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">−</text></g></g>
+            <g class="edge ns" data-e="m2" tabindex="-1"><path class="hit" d="M262 272L505 141"/><path class="ln" d="M262 272L505 141"/><g class="pill" transform="translate(420 188)"><rect class="pill-bg" x="-22" y="-13" width="44" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">n.s.</text></g></g>
+            <g class="edge ns" data-e="m3" tabindex="-1"><path class="hit" d="M262 298L359 377"/><path class="ln" d="M262 298L359 377"/><g class="pill" transform="translate(301 330)"><rect class="pill-bg" x="-22" y="-13" width="44" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">n.s.</text></g></g>
+            <g class="edge" data-e="m4" tabindex="-1"><path class="hit" d="M262 288L505 419"/><path class="ln" d="M262 288L505 419"/><g class="pill" transform="translate(420 373)"><rect class="pill-bg" x="-18" y="-13" width="36" height="26" rx="13"/><text class="pill-t" text-anchor="middle" dy="4.5">+</text></g></g>
+          </g>
+          <g id="nodes">
+            <g class="node" data-n="DR"><rect x="10" y="22" width="252" height="96" rx="14"/><text class="t1" x="136" y="66" text-anchor="middle">Digital-rights searches</text><text class="t2" x="136" y="90" text-anchor="middle">awareness-knowledge</text></g>
+            <g class="node" data-n="LOF"><rect x="10" y="232" width="252" height="96" rx="14"/><text class="t1" x="136" y="276" text-anchor="middle">Level of freedom</text><text class="t2" x="136" y="300" text-anchor="middle">not free · partly · free</text></g>
+            <g class="node" data-n="DM"><rect x="10" y="442" width="252" height="96" rx="14"/><text class="t1" x="136" y="486" text-anchor="middle">Drug-market searches</text><text class="t2" x="136" y="510" text-anchor="middle">awareness-knowledge</text></g>
+            <g class="node" data-n="TOR"><rect x="397" y="232" width="230" height="96" rx="14"/><text class="t1" x="512" y="276" text-anchor="middle">Tor searches</text><text class="t2" x="512" y="300" text-anchor="middle">how-to knowledge</text></g>
+            <g class="node" data-n="USE"><rect x="760" y="232" width="230" height="96" rx="14"/><text class="t1" x="875" y="276" text-anchor="middle">Daily Tor usage</text><text class="t2" x="875" y="300" text-anchor="middle">Tor Metrics, logged</text></g>
+          </g>
+        </svg>
+        <div class="legend-row">
+          <span><svg width="26" height="8" aria-hidden="true"><path d="M1 4H25" stroke="#cfc9de" stroke-width="2"/></svg>significant path</span>
+          <span><svg width="26" height="8" aria-hidden="true"><path d="M1 4H25" stroke="#6e6a7e" stroke-width="2" stroke-dasharray="6 5"/></svg>not significant</span>
+          <span>*** p &lt; .001 · * p &lt; .05 · unstandardized B</span>
+        </div>
+      </div>
+      <aside class="card detail reveal">
+        <div class="d-main" aria-live="polite">
+          <div class="hid" id="d-id">H3a</div>
+          <h3 id="d-title">Digital rights → daily usage</h3>
+          <p class="claim" id="d-claim"></p>
+          <div class="est" id="d-est"></div>
+          <div id="d-verdict"></div>
+        </div>
+        <div class="d-side">
+          <div class="lab">All hypotheses</div>
+          <div class="hyps" id="hyps" role="group" aria-label="Hypotheses"></div>
+          <div class="tally"><b>9 of 11</b><span>hypotheses supported. The two unsupported ones are moderation effects.</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FREEDOM ================= -->
+<section id="freedom" aria-labelledby="fr-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Country differences</div>
+      <h2 id="fr-h">Freedom changes the route to Tor</h2>
+      <p>Model-predicted lines by Freedom House status. Move along a chart, or focus it and use the arrow keys, to read the values.</p>
+    </div>
+    <div class="chart-grid">
+      <div class="card chart-card reveal">
+        <h3>Digital-rights searches → Tor searches</h3>
+        <p class="sub">The slope is steepest in not-free countries, where Tor serves as a censorship workaround (H4a).</p>
+        <div class="legend" data-legend></div>
+        <div class="chart" id="ch-rights"></div>
+      </div>
+      <div class="card chart-card reveal">
+        <h3>Drug-market searches → daily Tor usage</h3>
+        <p class="sub">The line rises in free countries but falls in not-free ones, where the Dark Web carries more risk (H5b).</p>
+        <div class="legend" data-legend></div>
+        <div class="chart" id="ch-drugs"></div>
+      </div>
+    </div>
+    <p class="small note">Predictions from linear mixed-effects models (Model 3 in Table 3 and the drug-market interaction model in Table 4 of the paper); other covariates held at typical values. Bands are 95% confidence intervals. Search indices are normalized across countries and years; outcomes are natural logs.</p>
+  </div>
+</section>
+
+<!-- ================= TRENDS ================= -->
+<section id="trends" aria-labelledby="t-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Five years, three regimes</div>
+      <h2 id="t-h">Every series runs higher in freer countries</h2>
+      <p>Usage peaked in 2014, after Edward Snowden’s 2013 revelations, then settled. Searches for Tor follow the same arc.</p>
+    </div>
+    <div class="shared-legend reveal" id="trend-legend"></div>
+    <div class="trend-grid">
+      <div class="card chart-card reveal"><h3>Daily Tor usage</h3><p class="sub">log of daily clients</p><div class="chart" id="tr-usage"></div></div>
+      <div class="card chart-card reveal"><h3>Tor searches</h3><p class="sub">how-to index, logged</p><div class="chart" id="tr-tor"></div></div>
+      <div class="card chart-card reveal"><h3>Digital-rights searches</h3><p class="sub">awareness index</p><div class="chart" id="tr-rights"></div></div>
+      <div class="card chart-card reveal"><h3>Drug-market searches</h3><p class="sub">awareness index</p><div class="chart" id="tr-drugs"></div></div>
+    </div>
+    <p class="small note">Country means by year with 95% confidence intervals. Paper Figure 4 shows the same series.</p>
+  </div>
+</section>
+
+<!-- ================= EXPLORE ================= -->
+<section id="explore" aria-labelledby="e-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Around the world</div>
+      <h2 id="e-h">Who connects to Tor, and from where?</h2>
+      <p>Daily Tor clients by country, averaged over 2013–2017. Usage is unequal: it is concentrated in free countries in Europe, North America and Oceania, and in a few less free ones such as Russia, Iran and the UAE.</p>
+    </div>
+    <div class="card share-bar reveal">
+      <h3>Share of the world’s daily Tor clients by level of freedom</h3>
+      <div class="stack" id="stack" role="img"></div>
+      <div class="stack-legend" id="stack-legend"></div>
+    </div>
+    <div class="card explorer reveal">
+      <div class="controls">
+        <div class="seg" role="group" aria-label="Metric" id="metric-seg">
+          <button type="button" data-m="d" aria-pressed="true">Daily users</button>
+          <button type="button" data-m="p" aria-pressed="false">Per 100k internet users</button>
+          <button type="button" data-m="s" aria-pressed="false">Share via bridges</button>
+        </div>
+        <div class="seg" role="group" aria-label="Level of freedom" id="level-seg">
+          <button type="button" data-l="all" aria-pressed="true">All</button>
+          <button type="button" data-l="F" aria-pressed="false"><i style="background:var(--F)"></i>Free</button>
+          <button type="button" data-l="PF" aria-pressed="false"><i style="background:var(--PF)"></i>Partly free</button>
+          <button type="button" data-l="NF" aria-pressed="false"><i style="background:var(--NF)"></i>Not free</button>
+        </div>
+        <label class="search"><span class="sr-only">Search countries</span>
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="Search a country…" autocomplete="off">
+        </label>
+      </div>
+      <div class="ex-meta"><span id="ex-count"></span><span id="ex-note"></span></div>
+      <ol class="rows" id="rows"></ol>
+      <button type="button" class="btn more" id="more">Show all</button>
+    </div>
+    <p class="small note">Tor Metrics estimates client connections per day, not unique people. Freedom status is each country’s most frequent Freedom House rating over 2013–2017; territories without a rating are shown in gray.</p>
+    <div class="card caveat reveal">
+      <b>Read with care</b>
+      <p>These are aggregate, country-level associations. They should not be read as describing individual users (the ecological fallacy). Google Trends does not disclose which terms make up a topic, so topics may overlap; for example, “Dark Web” searches may include “Tor”.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= CITE ================= -->
+<section id="cite" aria-labelledby="c-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Cite this work</div>
+      <h2 id="c-h">Citation</h2>
+      <p>First published online 30 January 2022 · <a href="https://doi.org/10.1177/14614448211072201">doi.org/10.1177/14614448211072201</a></p>
+    </div>
+    <div class="cite">
+      <div class="card codebox reveal">
+        <div class="bar-top"><span>APA</span><button type="button" class="copy" data-copy="cite-apa">Copy</button></div>
+        <p class="apa" id="cite-apa">Chen, Z., Jardine, E., Liu, X. F., &amp; Zhu, J. J. H. (2024). Seeking anonymity on the Internet: The knowledge accumulation process and global usage of the Tor network. <i>New Media &amp; Society, 26</i>(2), 1074–1095. https://doi.org/10.1177/14614448211072201</p>
+      </div>
+      <div class="card codebox reveal">
+        <div class="bar-top"><span>BibTeX</span><button type="button" class="copy" data-copy="cite-bib">Copy</button></div>
+<pre id="cite-bib">@article{chen2024seeking,
+  title   = {Seeking anonymity on the {Internet}: The
+             knowledge accumulation process and global
+             usage of the {Tor} network},
+  author  = {Chen, Zhicong and Jardine, Eric and Liu, Xiao Fan
+             and Zhu, Jonathan J. H.},
+  journal = {New Media \&amp; Society},
+  volume  = {26},
+  number  = {2},
+  pages   = {1074--1095},
+  year    = {2024},
+  doi     = {10.1177/14614448211072201}
+}</pre>
+      </div>
+    </div>
+    <div class="card star reveal">
+      <div>
+        <h3>Found this useful?</h3>
+        <p>Star the repository to follow updates and help other researchers find this work.</p>
+      </div>
+      <a class="btn primary js-repo" href="https://github.com/zhicongchen/seeking-anonymity-on-the-internet"><svg width="17" height="17" aria-hidden="true"><use href="#i-gh"/></svg>Star on GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p><b style="color:var(--ink)">Seeking Anonymity on the Internet</b></p>
+      <p>Zhicong Chen, Eric Jardine, Xiao Fan Liu &amp; Jonathan J. H. Zhu · <i>New Media &amp; Society</i>, 2024</p>
+    </div>
+    <div>
+      <p><a href="https://journals.sagepub.com/doi/abs/10.1177/14614448211072201">Paper</a> · <a class="js-repo" href="https://github.com/zhicongchen/seeking-anonymity-on-the-internet">GitHub</a> · <a href="https://zhicongchen.github.io/">Zhicong Chen</a></p>
+      <p>A page about anonymity that respects yours: no cookies, trackers or third-party scripts.</p>
+    </div>
+  </div>
+</footer>
+
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+
+<script type="application/json" id="study-data">{"interactions":{"rights_to_search":{"NF":{"x":[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23],"y":[0.4925,0.5174,0.5424,0.5673,0.5923,0.6172,0.6422,0.6671,0.6921,0.717,0.742,0.767,0.7919,0.8169,0.8418,0.8668,0.8917,0.9167,0.9416,0.9666,0.9916,1.0165,1.0415,1.0664,1.0914,1.1163,1.1413,1.1662,1.1912,1.2161,1.2411,1.2661,1.291,1.316,1.3409,1.3659,1.3908,1.4158,1.4407,1.4657,1.4907,1.5156,1.5406,1.5655,1.5905,1.6154,1.6404],"lo":[0.3599,0.3889,0.4169,0.4439,0.4699,0.4948,0.5185,0.5413,0.563,0.5837,0.6036,0.6228,0.6413,0.6592,0.6766,0.6935,0.71,0.7263,0.7422,0.7578,0.7733,0.7885,0.8036,0.8185,0.8333,0.848,0.8626,0.8771,0.8915,0.9058,0.92,0.9342,0.9484,0.9625,0.9765,0.9905,1.0045,1.0184,1.0323,1.0462,1.06,1.0738,1.0876,1.1014,1.1151,1.1289,1.1426],"hi":[0.625,0.646,0.6678,0.6907,0.7146,0.7397,0.7658,0.793,0.8212,0.8504,0.8804,0.9111,0.9425,0.9745,1.0071,1.0401,1.0734,1.1071,1.1411,1.1754,1.2098,1.2445,1.2793,1.3143,1.3494,1.3846,1.42,1.4554,1.4909,1.5265,1.5622,1.5979,1.6337,1.6695,1.7053,1.7412,1.7772,1.8132,1.8492,1.8852,1.9213,1.9574,1.9935,2.0297,2.0658,2.102,2.1382]},"F":{"x":[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23],"y":[0.7312,0.7406,0.7499,0.7593,0.7687,0.778,0.7874,0.7968,0.8061,0.8155,0.8249,0.8342,0.8436,0.853,0.8624,0.8717,0.8811,0.8905,0.8998,0.9092,0.9186,0.9279,0.9373,0.9467,0.956,0.9654,0.9748,0.9842,0.9935,1.0029,1.0123,1.0216,1.031,1.0404,1.0497,1.0591,1.0685,1.0778,1.0872,1.0966,1.106,1.1153,1.1247,1.1341,1.1434,1.1528,1.1622],"lo":[0.6039,0.6182,0.632,0.6454,0.6583,0.6705,0.6822,0.6931,0.7034,0.7129,0.7218,0.7299,0.7373,0.7441,0.7502,0.7558,0.7609,0.7656,0.7699,0.7738,0.7773,0.7806,0.7837,0.7865,0.7892,0.7917,0.794,0.7962,0.7983,0.8003,0.8021,0.8039,0.8057,0.8073,0.8089,0.8104,0.8119,0.8134,0.8148,0.8161,0.8174,0.8187,0.82,0.8212,0.8224,0.8236,0.8248],"hi":[0.8585,0.8629,0.8678,0.8732,0.8791,0.8855,0.8926,0.9004,0.9089,0.9181,0.928,0.9386,0.9499,0.9619,0.9745,0.9876,1.0012,1.0153,1.0298,1.0447,1.0598,1.0752,1.0909,1.1068,1.1229,1.1392,1.1556,1.1721,1.1888,1.2055,1.2224,1.2393,1.2563,1.2734,1.2906,1.3078,1.325,1.3423,1.3597,1.3771,1.3945,1.4119,1.4294,1.4469,1.4644,1.482,1.4996]},"PF":{"x":[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23],"y":[0.5871,0.595,0.6029,0.6107,0.6186,0.6265,0.6344,0.6423,0.6501,0.658,0.6659,0.6738,0.6817,0.6895,0.6974,0.7053,0.7132,0.7211,0.7289,0.7368,0.7447,0.7526,0.7605,0.7683,0.7762,0.7841,0.792,0.7999,0.8077,0.8156,0.8235,0.8314,0.8393,0.8471,0.855,0.8629,0.8708,0.8787,0.8865,0.8944,0.9023,0.9102,0.9181,0.9259,0.9338,0.9417,0.9496],"lo":[0.4689,0.481,0.4927,0.5038,0.5144,0.5242,0.5334,0.5419,0.5497,0.5567,0.5631,0.5687,0.5738,0.5782,0.5822,0.5856,0.5886,0.5913,0.5936,0.5956,0.5973,0.5988,0.6002,0.6013,0.6023,0.6031,0.6038,0.6045,0.605,0.6054,0.6057,0.606,0.6062,0.6064,0.6065,0.6065,0.6065,0.6065,0.6064,0.6063,0.6062,0.606,0.6059,0.6056,0.6054,0.6052,0.6049],"hi":[0.7054,0.7089,0.713,0.7177,0.7229,0.7288,0.7353,0.7426,0.7506,0.7593,0.7687,0.7788,0.7896,0.8009,0.8127,0.825,0.8377,0.8509,0.8643,0.8781,0.8921,0.9063,0.9208,0.9354,0.9502,0.9651,0.9801,0.9953,1.0105,1.0258,1.0413,1.0568,1.0723,1.0879,1.1036,1.1193,1.135,1.1508,1.1666,1.1825,1.1984,1.2143,1.2303,1.2462,1.2622,1.2782,1.2943]}},"drugs_to_usage":{"NF":{"x":[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28],"y":[6.6046,6.5822,6.5598,6.5374,6.515,6.4926,6.4702,6.4478,6.4254,6.403,6.3806,6.3582,6.3358,6.3134,6.291,6.2686,6.2462,6.2238,6.2014,6.179,6.1566,6.1343,6.1119,6.0895,6.0671,6.0447,6.0223,5.9999,5.9775,5.9551,5.9327,5.9103,5.8879,5.8655,5.8431,5.8207,5.7983,5.7759,5.7535,5.7311,5.7087,5.6863,5.6639,5.6415,5.6191,5.5967,5.5743,5.5519,5.5295,5.5071,5.4847,5.4623,5.4399,5.4175,5.3951,5.3727,5.3503],"lo":[6.366,6.352,6.3313,6.3037,6.2696,6.2299,6.1857,6.1379,6.0872,6.0344,5.98,5.9242,5.8674,5.8098,5.7516,5.6928,5.6336,5.5741,5.5142,5.4541,5.3937,5.3332,5.2725,5.2117,5.1507,5.0897,5.0285,4.9673,4.906,4.8446,4.7831,4.7216,4.6601,4.5985,4.5369,4.4752,4.4135,4.3518,4.29,4.2282,4.1664,4.1046,4.0427,3.9808,3.9189,3.857,3.7951,3.7331,3.6712,3.6092,3.5472,3.4852,3.4232,3.3612,3.2992,3.2371,3.1751],"hi":[6.8432,6.8124,6.7883,6.7711,6.7604,6.7553,6.7547,6.7578,6.7636,6.7716,6.7813,6.7922,6.8042,6.817,6.8305,6.8444,6.8588,6.8736,6.8887,6.904,6.9196,6.9353,6.9512,6.9672,6.9834,6.9996,7.016,7.0324,7.049,7.0656,7.0822,7.0989,7.1157,7.1325,7.1493,7.1662,7.1831,7.2,7.217,7.234,7.251,7.2681,7.2851,7.3022,7.3193,7.3364,7.3536,7.3707,7.3879,7.4051,7.4222,7.4394,7.4567,7.4739,7.4911,7.5083,7.5256]},"F":{"x":[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28],"y":[7.0805,7.1036,7.1268,7.1499,7.173,7.1962,7.2193,7.2425,7.2656,7.2887,7.3119,7.335,7.3581,7.3813,7.4044,7.4275,7.4507,7.4738,7.497,7.5201,7.5432,7.5664,7.5895,7.6126,7.6358,7.6589,7.682,7.7052,7.7283,7.7515,7.7746,7.7977,7.8209,7.844,7.8671,7.8903,7.9134,7.9365,7.9597,7.9828,8.006,8.0291,8.0522,8.0754,8.0985,8.1216,8.1448,8.1679,8.191,8.2142,8.2373,8.2605,8.2836,8.3067,8.3299,8.353,8.3761],"lo":[6.8348,6.8645,6.8939,6.9228,6.9513,6.9793,7.0068,7.0337,7.06,7.0857,7.1108,7.1353,7.159,7.1821,7.2045,7.2263,7.2473,7.2678,7.2877,7.3069,7.3256,7.3438,7.3616,7.3788,7.3957,7.4121,7.4283,7.444,7.4595,7.4747,7.4897,7.5044,7.5189,7.5333,7.5474,7.5614,7.5752,7.5889,7.6025,7.6159,7.6293,7.6425,7.6557,7.6688,7.6817,7.6947,7.7075,7.7203,7.733,7.7457,7.7583,7.7708,7.7834,7.7958,7.8083,7.8207,7.833],"hi":[7.3262,7.3428,7.3597,7.377,7.3948,7.4131,7.4319,7.4512,7.4712,7.4917,7.5129,7.5348,7.5573,7.5805,7.6043,7.6288,7.654,7.6798,7.7063,7.7333,7.7608,7.7889,7.8174,7.8464,7.8759,7.9057,7.9358,7.9663,7.9971,8.0282,8.0595,8.091,8.1228,8.1547,8.1869,8.2191,8.2516,8.2842,8.3169,8.3497,8.3826,8.4156,8.4488,8.482,8.5153,8.5486,8.582,8.6155,8.6491,8.6827,8.7164,8.7501,8.7838,8.8176,8.8514,8.8853,8.9192]},"PF":{"x":[0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28],"y":[6.8242,6.8425,6.8608,6.8791,6.8974,6.9157,6.934,6.9523,6.9706,6.9889,7.0072,7.0255,7.0438,7.0621,7.0804,7.0987,7.117,7.1354,7.1537,7.172,7.1903,7.2086,7.2269,7.2452,7.2635,7.2818,7.3001,7.3184,7.3367,7.355,7.3733,7.3916,7.4099,7.4282,7.4465,7.4648,7.4831,7.5014,7.5197,7.538,7.5563,7.5746,7.5929,7.6112,7.6295,7.6478,7.6661,7.6844,7.7027,7.721,7.7393,7.7577,7.776,7.7943,7.8126,7.8309,7.8492],"lo":[6.6185,6.6421,6.6644,6.6854,6.705,6.7232,6.7399,6.7554,6.7695,6.7823,6.7941,6.8048,6.8145,6.8235,6.8316,6.8392,6.8461,6.8526,6.8586,6.8642,6.8695,6.8744,6.8791,6.8836,6.8878,6.8919,6.8958,6.8995,6.9031,6.9066,6.9099,6.9132,6.9164,6.9194,6.9224,6.9254,6.9283,6.9311,6.9338,6.9365,6.9392,6.9418,6.9444,6.9469,6.9495,6.9519,6.9544,6.9568,6.9592,6.9616,6.9639,6.9662,6.9685,6.9708,6.9731,6.9753,6.9776],"hi":[7.0299,7.0429,7.0572,7.0729,7.0899,7.1083,7.1281,7.1493,7.1718,7.1955,7.2204,7.2463,7.2731,7.3008,7.3292,7.3583,7.388,7.4181,7.4487,7.4797,7.511,7.5427,7.5746,7.6067,7.6391,7.6717,7.7044,7.7373,7.7703,7.8034,7.8366,7.87,7.9034,7.937,7.9706,8.0042,8.038,8.0717,8.1056,8.1395,8.1734,8.2074,8.2414,8.2755,8.3096,8.3437,8.3779,8.4121,8.4463,8.4805,8.5148,8.5491,8.5834,8.6177,8.652,8.6864,8.7207]}}},"trends":{"usage":{"F":{"year":[2013,2014,2015,2016,2017],"mean":[7.2679,7.5546,7.3758,7.1986,7.035],"lo":[6.6907,6.9837,6.821,6.6267,6.4358],"hi":[7.8451,8.1255,7.9305,7.7706,7.6343],"n":[91,89,90,87,87]},"NF":{"year":[2013,2014,2015,2016,2017],"mean":[5.8991,6.1327,6.2496,6.1866,6.093],"lo":[5.2539,5.4739,5.6536,5.5998,5.449],"hi":[6.5444,6.7916,6.8456,6.7734,6.737],"n":[47,49,52,51,50]},"PF":{"year":[2013,2014,2015,2016,2017],"mean":[6.6467,6.874,6.6528,6.4564,6.4829],"lo":[6.0818,6.3485,6.1229,5.9696,5.9879],"hi":[7.2117,7.3996,7.1827,6.9431,6.978],"n":[58,59,55,59,59]}},"tor":{"F":{"year":[2013,2014,2015,2016,2017],"mean":[0.8726,1.0464,0.9365,0.6161,0.8237],"lo":[0.6889,0.832,0.7547,0.4838,0.6597],"hi":[1.0562,1.2608,1.1183,0.7483,0.9878],"n":[89,87,88,85,85]},"NF":{"year":[2013,2014,2015,2016,2017],"mean":[0.3582,0.4896,0.3869,0.3261,0.4692],"lo":[0.14,0.2506,0.2046,0.1678,0.2575],"hi":[0.5764,0.7286,0.5692,0.4844,0.6809],"n":[47,49,52,51,50]},"PF":{"year":[2013,2014,2015,2016,2017],"mean":[0.4495,0.6767,0.6286,0.3822,0.5585],"lo":[0.2676,0.4509,0.4045,0.2308,0.3611],"hi":[0.6315,0.9024,0.8526,0.5336,0.7559],"n":[58,59,55,59,59]}},"rights":{"F":{"year":[2013,2014,2015,2016,2017],"mean":[5.1553,4.9287,4.5134,3.8995,3.9453],"lo":[3.906,3.7122,3.4562,2.9427,2.9714],"hi":[6.4045,6.1452,5.5706,4.8563,4.9192],"n":[89,87,88,85,85]},"NF":{"year":[2013,2014,2015,2016,2017],"mean":[2.021,2.071,1.8189,1.7856,2.6397],"lo":[0.7646,0.8626,0.7094,0.7197,1.3399],"hi":[3.2773,3.2794,2.9284,2.8515,3.9395],"n":[47,49,52,51,50]},"PF":{"year":[2013,2014,2015,2016,2017],"mean":[4.537,4.2873,3.5812,2.8504,2.8053],"lo":[2.9001,2.7793,2.311,1.8141,1.7298],"hi":[6.1739,5.7952,4.8515,3.8867,3.8808],"n":[58,59,55,59,59]}},"drugs":{"F":{"year":[2013,2014,2015,2016,2017],"mean":[5.6848,6.5505,7.2766,6.0881,6.2613],"lo":[4.2843,5.017,5.6142,4.6255,4.6842],"hi":[7.0852,8.0841,8.9389,7.5508,7.8384],"n":[89,87,88,85,85]},"NF":{"year":[2013,2014,2015,2016,2017],"mean":[0.6604,0.7958,0.8965,1.0346,0.8749],"lo":[0.175,0.3355,0.3937,0.4598,0.413],"hi":[1.1457,1.2562,1.3993,1.6095,1.3368],"n":[47,49,52,51,50]},"PF":{"year":[2013,2014,2015,2016,2017],"mean":[2.3989,3.2276,3.9567,2.8877,2.4055],"lo":[1.4693,2.0353,2.5446,1.925,1.4622],"hi":[3.3285,4.4199,5.3688,3.8504,3.3488],"n":[58,59,55,59,59]}}},"countries":[{"n":"Afghanistan","c":"AFG","f":"NF","d":491.5,"b":14.7,"p":15.41,"ip":9.2,"r":0,"g":0},{"n":"Aland Islands","c":"ALA","f":null,"d":71.8,"b":0.3,"p":null,"ip":null,"r":0,"g":0},{"n":"Albania","c":"ALB","f":"PF","d":1763.9,"b":6.5,"p":95.99,"ip":63.8,"r":0,"g":0},{"n":"Algeria","c":"DZA","f":"NF","d":4016.8,"b":139.2,"p":27.74,"ip":36.2,"r":9.03,"g":2.23},{"n":"American Samoa","c":"ASM","f":null,"d":45,"b":0.5,"p":null,"ip":null,"r":0,"g":0},{"n":"Andorra","c":"AND","f":"F","d":185.8,"b":0.7,"p":248.58,"ip":95.3,"r":0,"g":0},{"n":"Angola","c":"AGO","f":"NF","d":323.5,"b":4.2,"p":8.27,"ip":14,"r":0,"g":0},{"n":"Anguilla","c":"AIA","f":null,"d":47.9,"b":0.1,"p":null,"ip":null,"r":0,"g":0},{"n":"Antarctica","c":"ATA","f":null,"d":3.6,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Antigua and Barbuda","c":"ATG","f":"F","d":122.6,"b":0.6,"p":187,"ip":70,"r":0,"g":0},{"n":"Argentina","c":"ARG","f":"F","d":35279.8,"b":89.5,"p":120.91,"ip":67.6,"r":9.83,"g":14.33},{"n":"Armenia","c":"ARM","f":"PF","d":862.2,"b":5.4,"p":51.75,"ip":56.9,"r":0,"g":0},{"n":"Aruba","c":"ABW","f":null,"d":144.3,"b":1.1,"p":156.43,"ip":88.4,"r":0,"g":0},{"n":"Australia","c":"AUS","f":"F","d":24097,"b":288.1,"p":118.84,"ip":85,"r":15.65,"g":20.84},{"n":"Austria","c":"AUT","f":"F","d":14510.4,"b":100.3,"p":200.88,"ip":83.6,"r":5.67,"g":14.65},{"n":"Azerbaijan","c":"AZE","f":"NF","d":1158,"b":18.2,"p":15.7,"ip":76.4,"r":0,"g":2.17},{"n":"Bahamas","c":"BHS","f":"F","d":481.8,"b":2.1,"p":164.09,"ip":78.4,"r":0,"g":0},{"n":"Bahrain","c":"BHR","f":"NF","d":930.7,"b":10.2,"p":71.54,"ip":93.6,"r":0,"g":0},{"n":"Bangladesh","c":"BGD","f":"PF","d":2404.9,"b":100.1,"p":11.29,"ip":13.6,"r":3.66,"g":7.36},{"n":"Barbados","c":"BRB","f":"F","d":413.6,"b":1.9,"p":188.58,"ip":76.9,"r":0,"g":0},{"n":"Belarus","c":"BLR","f":"NF","d":5967.5,"b":398.2,"p":97.98,"ip":64.2,"r":3.39,"g":1.8},{"n":"Belgium","c":"BEL","f":"F","d":14974.8,"b":84.9,"p":155.78,"ip":85.3,"r":10.58,"g":9.97},{"n":"Belize","c":"BLZ","f":"F","d":141,"b":2.3,"p":94.73,"ip":41.1,"r":0,"g":0},{"n":"Benin","c":"BEN","f":"F","d":637.6,"b":8.3,"p":54.62,"ip":10.8,"r":0,"g":0},{"n":"Bermuda","c":"BMU","f":null,"d":131.6,"b":1,"p":208.74,"ip":97.4,"r":0,"g":0},{"n":"Bhutan","c":"BTN","f":"PF","d":64.1,"b":0.7,"p":24.06,"ip":36.5,"r":0,"g":0},{"n":"Bolivia (Plurinational State of)","c":"BOL","f":"PF","d":1204.1,"b":17.6,"p":29.01,"ip":38.1,"r":8.61,"g":14.43},{"n":"Bonaire, Sint Eustatius and Saba","c":"BES","f":null,"d":16.8,"b":0.1,"p":null,"ip":null,"r":null,"g":null},{"n":"Bosnia and Herzegovina","c":"BIH","f":"PF","d":2284.1,"b":6.6,"p":120.51,"ip":55.2,"r":0.55,"g":3.82},{"n":"Botswana","c":"BWA","f":"F","d":187.5,"b":2.6,"p":23.07,"ip":38.1,"r":0,"g":0},{"n":"Bouvet Island","c":"BVT","f":null,"d":0,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Brazil","c":"BRA","f":"F","d":84038.8,"b":1006,"p":70.24,"ip":58.5,"r":7.15,"g":11.42},{"n":"British Indian Ocean Territory","c":"IOT","f":null,"d":1.6,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Brunei Darussalam","c":"BRN","f":"NF","d":411.6,"b":3.5,"p":127.15,"ip":77.9,"r":0,"g":0},{"n":"Bulgaria","c":"BGR","f":"F","d":8682.7,"b":32.6,"p":209.91,"ip":57.7,"r":1.79,"g":9.86},{"n":"Burkina Faso","c":"BFA","f":"PF","d":150.8,"b":1.7,"p":6.6,"ip":12.5,"r":0,"g":0},{"n":"Burundi","c":"BDI","f":"NF","d":37.6,"b":0.8,"p":11.88,"ip":3.1,"r":0,"g":0},{"n":"Cabo Verde","c":"CPV","f":"F","d":109.4,"b":1.2,"p":45.64,"ip":45.6,"r":0,"g":0},{"n":"Cambodia","c":"KHM","f":"NF","d":445.1,"b":5.8,"p":15.39,"ip":18.4,"r":0,"g":0},{"n":"Cameroon","c":"CMR","f":"NF","d":452.8,"b":6.8,"p":10.31,"ip":18.7,"r":0,"g":0},{"n":"Canada","c":"CAN","f":"F","d":39622.4,"b":331.4,"p":124.38,"ip":89,"r":14.02,"g":25.79},{"n":"Cayman Islands","c":"CYM","f":null,"d":129.3,"b":1.2,"p":273.62,"ip":76.5,"r":0,"g":0},{"n":"Central African Republic","c":"CAF","f":"NF","d":10.5,"b":0.2,"p":6.07,"ip":3.8,"r":0,"g":0},{"n":"Chad","c":"TCD","f":"NF","d":92,"b":3,"p":15.73,"ip":4.1,"r":0,"g":0},{"n":"Chile","c":"CHL","f":"F","d":10339.1,"b":53.3,"p":79.24,"ip":72.3,"r":15.6,"g":17.36},{"n":"China","c":"CHN","f":"NF","d":2403,"b":597.1,"p":0.35,"ip":50.3,"r":6.58,"g":2.79},{"n":"Christmas Island","c":"CXR","f":null,"d":1.1,"b":0.1,"p":null,"ip":null,"r":0,"g":0},{"n":"Cocos (Keeling) Islands","c":"CCK","f":null,"d":0.4,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Colombia","c":"COL","f":"PF","d":11087.9,"b":81.5,"p":41.45,"ip":56.1,"r":15.78,"g":10.75},{"n":"Comoros","c":"COM","f":"PF","d":21.1,"b":0.3,"p":36.19,"ip":7.5,"r":0,"g":0},{"n":"Congo","c":"COG","f":"NF","d":87,"b":1.5,"p":23.4,"ip":7.6,"r":0,"g":0},{"n":"Congo, Democratic Republic of the","c":"COD","f":"NF","d":192.1,"b":5.2,"p":5.17,"ip":4.8,"r":0,"g":0},{"n":"Cook Islands","c":"COK","f":null,"d":12.5,"b":0.1,"p":null,"ip":null,"r":0,"g":0},{"n":"Costa Rica","c":"CRI","f":"F","d":1698.7,"b":10.4,"p":59.07,"ip":59.2,"r":10.24,"g":13.59},{"n":"Cote d'Ivoire","c":"CIV","f":"PF","d":973.5,"b":26,"p":13.35,"ip":31,"r":0,"g":0},{"n":"Croatia","c":"HRV","f":"F","d":3701.4,"b":23,"p":127.78,"ip":69,"r":4.33,"g":12.22},{"n":"Cuba","c":"CUB","f":"NF","d":321,"b":7.9,"p":7.29,"ip":38.9,"r":0,"g":0},{"n":"Curacao","c":"CUW","f":null,"d":187.7,"b":0.8,"p":180.62,"ip":65,"r":null,"g":null},{"n":"Cyprus","c":"CYP","f":"F","d":1390.7,"b":6.4,"p":164.74,"ip":72.6,"r":0,"g":0.15},{"n":"Czechia","c":"CZE","f":"F","d":12698.1,"b":68.3,"p":158.7,"ip":75.8,"r":10.82,"g":15.2},{"n":"Denmark","c":"DNK","f":"F","d":6660.6,"b":49.9,"p":121.73,"ip":96.2,"r":7.13,"g":13.65},{"n":"Djibouti","c":"DJI","f":"NF","d":53.3,"b":2.8,"p":28.45,"ip":20.2,"r":0,"g":0},{"n":"Dominica","c":"DMA","f":"F","d":73.5,"b":0.2,"p":166.4,"ip":62,"r":0,"g":0},{"n":"Dominican Republic","c":"DOM","f":"F","d":2932.7,"b":11.5,"p":50.61,"ip":56.2,"r":5.74,"g":5.69},{"n":"Ecuador","c":"ECU","f":"PF","d":3818.1,"b":31.6,"p":47.65,"ip":49.2,"r":10.63,"g":10.1},{"n":"Egypt","c":"EGY","f":"NF","d":7319.5,"b":271.4,"p":21.04,"ip":37.5,"r":8.69,"g":2.39},{"n":"El Salvador","c":"SLV","f":"F","d":954.3,"b":8.5,"p":54.81,"ip":27.5,"r":14.86,"g":3.21},{"n":"Equatorial Guinea","c":"GNQ","f":"NF","d":111.9,"b":2.6,"p":44.49,"ip":21.3,"r":0,"g":0},{"n":"Eritrea","c":"ERI","f":"NF","d":6,"b":0.2,"p":null,"ip":1.1,"r":0,"g":0},{"n":"Estonia","c":"EST","f":"F","d":2105.8,"b":13.6,"p":186.91,"ip":85.6,"r":0,"g":3.52},{"n":"Eswatini","c":"SWZ","f":"NF","d":36.8,"b":0.8,"p":10.92,"ip":30.4,"r":0,"g":0},{"n":"Ethiopia","c":"ETH","f":"NF","d":646.3,"b":44.6,"p":5.24,"ip":12,"r":0,"g":0},{"n":"Falkland Islands (Malvinas)","c":"FLK","f":null,"d":8.4,"b":0.6,"p":null,"ip":null,"r":0,"g":0},{"n":"Faroe Islands","c":"FRO","f":null,"d":120.3,"b":0.5,"p":266.13,"ip":94,"r":0,"g":0},{"n":"Fiji","c":"FJI","f":"PF","d":100.2,"b":2.7,"p":27.2,"ip":42.3,"r":0,"g":0},{"n":"Finland","c":"FIN","f":"F","d":8405.9,"b":78.7,"p":174.57,"ip":87.9,"r":6.38,"g":10.9},{"n":"France","c":"FRA","f":"F","d":126321.4,"b":561,"p":235.47,"ip":80.7,"r":10.92,"g":9.32},{"n":"French Guiana","c":"GUF","f":null,"d":239,"b":0.8,"p":null,"ip":null,"r":0,"g":0},{"n":"French Polynesia","c":"PYF","f":null,"d":324.5,"b":1.3,"p":183.64,"ip":64.6,"r":0,"g":0},{"n":"French Southern Territories","c":"ATF","f":null,"d":0,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Gabon","c":"GAB","f":"NF","d":176.7,"b":2.6,"p":20.03,"ip":44.9,"r":0,"g":0},{"n":"Gambia","c":"GMB","f":"NF","d":94.9,"b":2,"p":26.81,"ip":16.9,"r":0,"g":0},{"n":"Georgia","c":"GEO","f":"PF","d":1530.1,"b":9.6,"p":81.19,"ip":50.6,"r":0,"g":1.06},{"n":"Germany","c":"DEU","f":"F","d":207770.9,"b":851.2,"p":298.27,"ip":85.3,"r":6.01,"g":14},{"n":"Ghana","c":"GHA","f":"F","d":940.4,"b":27.2,"p":12.02,"ip":27.8,"r":1.21,"g":2.72},{"n":"Gibraltar","c":"GIB","f":null,"d":91.7,"b":0.4,"p":354.23,"ip":76.8,"r":0,"g":0},{"n":"Greece","c":"GRC","f":"F","d":12086.1,"b":45.1,"p":169.21,"ip":65.9,"r":3.07,"g":8.35},{"n":"Greenland","c":"GRL","f":null,"d":45.8,"b":0.5,"p":120.33,"ip":67.6,"r":0,"g":0},{"n":"Grenada","c":"GRD","f":"F","d":128,"b":0.7,"p":228.54,"ip":51.1,"r":0,"g":0},{"n":"Guadeloupe","c":"GLP","f":null,"d":428.2,"b":1.9,"p":null,"ip":null,"r":0,"g":0},{"n":"Guam","c":"GUM","f":null,"d":180.6,"b":2,"p":152.35,"ip":73.1,"r":0,"g":0},{"n":"Guatemala","c":"GTM","f":"PF","d":1052.1,"b":12.6,"p":19.52,"ip":34.3,"r":9.9,"g":9.5},{"n":"Guernsey","c":"GGY","f":null,"d":88.3,"b":0.8,"p":null,"ip":null,"r":0,"g":0},{"n":"Guinea","c":"GIN","f":"PF","d":49.7,"b":1.2,"p":4.55,"ip":9.4,"r":0,"g":0},{"n":"Guinea-Bissau","c":"GNB","f":"PF","d":14.1,"b":0.1,"p":22.88,"ip":3.5,"r":0,"g":0},{"n":"Guyana","c":"GUY","f":"F","d":182,"b":1.5,"p":69.73,"ip":34,"r":0,"g":0},{"n":"Haiti","c":"HTI","f":"PF","d":214.6,"b":1.9,"p":17.06,"ip":11.8,"r":0,"g":0},{"n":"Holy See","c":"VAT","f":null,"d":17.9,"b":0.8,"p":null,"ip":null,"r":null,"g":null},{"n":"Honduras","c":"HND","f":"PF","d":716.5,"b":5.4,"p":31.24,"ip":25,"r":8.08,"g":2.26},{"n":"Hong Kong","c":"HKG","f":"PF","d":6023.2,"b":55.3,"p":99.32,"ip":83.2,"r":13.73,"g":5.58},{"n":"Hungary","c":"HUN","f":"F","d":8834.8,"b":46.4,"p":119.03,"ip":75.4,"r":2.14,"g":8.95},{"n":"Iceland","c":"ISL","f":"F","d":1227.9,"b":9.8,"p":377.65,"ip":97.9,"r":0,"g":0.03},{"n":"India","c":"IND","f":"F","d":37734.8,"b":660.6,"p":13.1,"ip":21.9,"r":6.07,"g":10.59},{"n":"Indonesia","c":"IDN","f":"PF","d":19614.4,"b":250.9,"p":33.8,"ip":22.4,"r":4.96,"g":3.61},{"n":"Iran (Islamic Republic of)","c":"IRN","f":"NF","d":17268.8,"b":1550.2,"p":47.19,"ip":46.4,"r":22.5,"g":3.81},{"n":"Iraq","c":"IRQ","f":"NF","d":1552.4,"b":33.2,"p":14.23,"ip":30.2,"r":5.65,"g":0.26},{"n":"Ireland","c":"IRL","f":"F","d":7112.5,"b":54.3,"p":182.2,"ip":82.9,"r":9.9,"g":21.17},{"n":"Isle of Man","c":"IMN","f":null,"d":179.7,"b":2,"p":null,"ip":null,"r":0,"g":0},{"n":"Israel","c":"ISR","f":"F","d":9273.1,"b":56.9,"p":143.89,"ip":76.8,"r":5.53,"g":6.91},{"n":"Italy","c":"ITA","f":"F","d":71995.8,"b":345.3,"p":200.31,"ip":59.3,"r":14.91,"g":12.61},{"n":"Jamaica","c":"JAM","f":"F","d":780.4,"b":4.5,"p":61.54,"ip":43.8,"r":0.2,"g":0},{"n":"Japan","c":"JPN","f":"F","d":45287.3,"b":227.3,"p":39.92,"ip":89.2,"r":6.6,"g":2.52},{"n":"Jersey","c":"JEY","f":null,"d":143.1,"b":1.7,"p":null,"ip":null,"r":0,"g":0},{"n":"Jordan","c":"JOR","f":"NF","d":1629.2,"b":43,"p":31.69,"ip":55.4,"r":10.01,"g":0.27},{"n":"Kazakhstan","c":"KAZ","f":"NF","d":4006.6,"b":266.7,"p":32.48,"ip":70.2,"r":2.7,"g":5.71},{"n":"Kenya","c":"KEN","f":"PF","d":1136.1,"b":37.1,"p":14.69,"ip":16.1,"r":8.04,"g":3.21},{"n":"Kiribati","c":"KIR","f":"F","d":2.4,"b":0,"p":16.46,"ip":13,"r":0,"g":0},{"n":"Korea (Democratic People's Republic of)","c":"PRK","f":"NF","d":71.7,"b":1,"p":null,"ip":null,"r":0,"g":0},{"n":"Korea, Republic of","c":"KOR","f":"F","d":8892.4,"b":100.1,"p":19.38,"ip":90,"r":5.78,"g":2.97},{"n":"Kuwait","c":"KWT","f":"PF","d":1788.8,"b":21.2,"p":57.76,"ip":80.9,"r":3.79,"g":0.44},{"n":"Kyrgyzstan","c":"KGZ","f":"PF","d":447.9,"b":7.4,"p":23.89,"ip":31.3,"r":0,"g":2.51},{"n":"Lao People's Democratic Republic","c":"LAO","f":"NF","d":214.5,"b":1.6,"p":17.12,"ip":18.5,"r":0,"g":0},{"n":"Latvia","c":"LVA","f":"F","d":3822.6,"b":19.9,"p":247.81,"ip":78,"r":0,"g":0.12},{"n":"Lebanon","c":"LBN","f":"PF","d":1313.6,"b":20,"p":27.36,"ip":74.4,"r":4.61,"g":0.07},{"n":"Lesotho","c":"LSO","f":"F","d":81.9,"b":1,"p":16.77,"ip":23.7,"r":0,"g":0},{"n":"Liberia","c":"LBR","f":"PF","d":104.1,"b":4.1,"p":20.34,"ip":11.4,"r":0,"g":0},{"n":"Libya","c":"LBY","f":"NF","d":728.5,"b":18.2,"p":59.31,"ip":19.1,"r":1.1,"g":0},{"n":"Liechtenstein","c":"LIE","f":"F","d":130,"b":0.9,"p":360.59,"ip":96.4,"r":0,"g":0},{"n":"Lithuania","c":"LTU","f":"F","d":5201.9,"b":18.4,"p":246.73,"ip":72.8,"r":2.42,"g":4.57},{"n":"Luxembourg","c":"LUX","f":"F","d":1672.4,"b":18.7,"p":305.52,"ip":96.1,"r":0,"g":0},{"n":"Macao","c":"MAC","f":null,"d":345.2,"b":26.9,"p":75.8,"ip":75.6,"r":0,"g":0},{"n":"Madagascar","c":"MDG","f":"PF","d":412.6,"b":8.1,"p":32.99,"ip":5.1,"r":0,"g":0},{"n":"Malawi","c":"MWI","f":"PF","d":92.9,"b":1.5,"p":6.59,"ip":8.3,"r":0,"g":0},{"n":"Malaysia","c":"MYS","f":"PF","d":10198.3,"b":75.4,"p":47.9,"ip":70.1,"r":7,"g":4.9},{"n":"Maldives","c":"MDV","f":"PF","d":235.2,"b":2.8,"p":94.84,"ip":54,"r":0,"g":0},{"n":"Mali","c":"MLI","f":"PF","d":158.5,"b":2.4,"p":9.95,"ip":9,"r":0,"g":0},{"n":"Malta","c":"MLT","f":"F","d":664.1,"b":4.3,"p":197.15,"ip":75.4,"r":0,"g":0},{"n":"Marshall Islands","c":"MHL","f":"F","d":12.9,"b":0.4,"p":94.6,"ip":23.7,"r":0,"g":0},{"n":"Martinique","c":"MTQ","f":null,"d":461.3,"b":2.1,"p":null,"ip":null,"r":0,"g":0},{"n":"Mauritania","c":"MRT","f":"NF","d":113.9,"b":1.4,"p":19.56,"ip":14.2,"r":0,"g":0},{"n":"Mauritius","c":"MUS","f":"F","d":765,"b":5.2,"p":124.87,"ip":48.5,"r":0.54,"g":0},{"n":"Mayotte","c":"MYT","f":null,"d":59.2,"b":0.2,"p":null,"ip":null,"r":0,"g":0},{"n":"Mexico","c":"MEX","f":"PF","d":33813.6,"b":242.6,"p":51.52,"ip":53.7,"r":16.62,"g":13.51},{"n":"Micronesia (Federated States of)","c":"FSM","f":"F","d":32.1,"b":0.3,"p":93.55,"ip":31.5,"r":0,"g":0},{"n":"Moldova, Republic of","c":"MDA","f":"PF","d":13159,"b":15.9,"p":680.26,"ip":68.6,"r":0,"g":1.55},{"n":"Monaco","c":"MCO","f":"F","d":158.2,"b":0.9,"p":447.76,"ip":93.7,"r":0,"g":0},{"n":"Mongolia","c":"MNG","f":"F","d":599.6,"b":8.1,"p":93.98,"ip":21.2,"r":0,"g":0.35},{"n":"Montenegro","c":"MNE","f":"F","d":511,"b":2.8,"p":124.26,"ip":66.1,"r":0,"g":0},{"n":"Montserrat","c":"MSR","f":null,"d":7.7,"b":0.1,"p":null,"ip":null,"r":0,"g":0},{"n":"Morocco","c":"MAR","f":"PF","d":4777.4,"b":80.1,"p":23.76,"ip":58,"r":9.77,"g":4.64},{"n":"Mozambique","c":"MOZ","f":"PF","d":207.8,"b":3.4,"p":6.25,"ip":12.2,"r":0,"g":0},{"n":"Myanmar","c":"MMR","f":"NF","d":303.5,"b":5,"p":2.96,"ip":19.4,"r":0,"g":0},{"n":"Namibia","c":"NAM","f":"F","d":306.9,"b":2.5,"p":47.95,"ip":27.3,"r":0,"g":0},{"n":"Nauru","c":"NRU","f":"F","d":2.9,"b":0,"p":44.07,"ip":54.6,"r":0,"g":0},{"n":"Nepal","c":"NPL","f":"PF","d":621.1,"b":8,"p":11.4,"ip":20,"r":0,"g":9.11},{"n":"Netherlands","c":"NLD","f":"F","d":45021.9,"b":328.8,"p":288.05,"ip":92.2,"r":10.68,"g":16.72},{"n":"New Caledonia","c":"NCL","f":null,"d":462.8,"b":1.5,"p":231.9,"ip":73.2,"r":0,"g":0},{"n":"New Zealand","c":"NZL","f":"F","d":4109.1,"b":33.8,"p":102.25,"ip":87.2,"r":15.4,"g":13.05},{"n":"Nicaragua","c":"NIC","f":"PF","d":497.2,"b":6.5,"p":37.81,"ip":21,"r":10.59,"g":2.85},{"n":"Niger","c":"NER","f":"PF","d":81,"b":1.7,"p":9.99,"ip":3.9,"r":0,"g":0},{"n":"Nigeria","c":"NGA","f":"PF","d":1927.7,"b":68.9,"p":3.67,"ip":28.8,"r":5.33,"g":4.16},{"n":"Niue","c":"NIU","f":null,"d":1.3,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Norfolk Island","c":"NFK","f":null,"d":0.5,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"North Macedonia","c":"MKD","f":"PF","d":1486.6,"b":5.2,"p":102.04,"ip":70.1,"r":0,"g":0.14},{"n":"Northern Mariana Islands","c":"MNP","f":null,"d":55.9,"b":0.3,"p":null,"ip":null,"r":0,"g":0},{"n":"Norway","c":"NOR","f":"F","d":6391.8,"b":49.1,"p":127.96,"ip":96.4,"r":6.32,"g":16.63},{"n":"Oman","c":"OMN","f":"NF","d":1974.4,"b":59.8,"p":63.08,"ip":73.4,"r":0.85,"g":0},{"n":"Pakistan","c":"PAK","f":"PF","d":6324.4,"b":118.6,"p":24.39,"ip":13,"r":7.25,"g":5.62},{"n":"Palau","c":"PLW","f":"F","d":9.2,"b":1.3,"p":null,"ip":null,"r":0,"g":0},{"n":"Palestine, State of","c":"PSE","f":null,"d":713.2,"b":13.4,"p":null,"ip":null,"r":0,"g":0},{"n":"Panama","c":"PAN","f":"F","d":1118,"b":8.6,"p":55.74,"ip":50.4,"r":6.28,"g":5.08},{"n":"Papua New Guinea","c":"PNG","f":"PF","d":107.5,"b":3.8,"p":16.31,"ip":8.1,"r":0,"g":0},{"n":"Paraguay","c":"PRY","f":"PF","d":1241.4,"b":7.1,"p":37.89,"ip":48.8,"r":5.86,"g":14.48},{"n":"Peru","c":"PER","f":"F","d":5814.2,"b":36.7,"p":44.32,"ip":42.9,"r":13.08,"g":9.01},{"n":"Philippines","c":"PHL","f":"PF","d":10078.8,"b":102.6,"p":19.77,"ip":49.9,"r":12.4,"g":6.92},{"n":"Pitcairn","c":"PCN","f":null,"d":0.3,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Poland","c":"POL","f":"F","d":46927.7,"b":156.9,"p":178.11,"ip":69.3,"r":6.19,"g":8.88},{"n":"Portugal","c":"PRT","f":"F","d":10306.3,"b":56.8,"p":146.43,"ip":67.9,"r":7.47,"g":8.49},{"n":"Puerto Rico","c":"PRI","f":"F","d":1363.4,"b":9.1,"p":57.73,"ip":68.1,"r":4.75,"g":7.98},{"n":"Qatar","c":"QAT","f":"NF","d":1950.2,"b":35.4,"p":82.6,"ip":92.4,"r":0.39,"g":0},{"n":"Reunion","c":"REU","f":null,"d":763.6,"b":3.9,"p":null,"ip":null,"r":1.52,"g":0},{"n":"Romania","c":"ROU","f":"F","d":15121.8,"b":183.6,"p":135.08,"ip":56.6,"r":11.18,"g":7.39},{"n":"Russian Federation","c":"RUS","f":"NF","d":162833.2,"b":3001.8,"p":158,"ip":71.5,"r":4.5,"g":7.57},{"n":"Rwanda","c":"RWA","f":"NF","d":148.1,"b":4.3,"p":8.11,"ip":15.9,"r":0,"g":0},{"n":"Saint Barthélemy","c":"BLM","f":null,"d":18.9,"b":0.1,"p":null,"ip":null,"r":null,"g":null},{"n":"Saint Helena, Ascension and Tristan da Cunha","c":"SHN","f":null,"d":0.5,"b":0,"p":null,"ip":null,"r":2.89,"g":0.33},{"n":"Saint Kitts and Nevis","c":"KNA","f":"F","d":103.1,"b":0.6,"p":274.87,"ip":73.2,"r":0,"g":0},{"n":"Saint Lucia","c":"LCA","f":"F","d":122.3,"b":0.6,"p":158.03,"ip":43.2,"r":0,"g":0},{"n":"Saint Martin (French part)","c":"MAF","f":null,"d":61.1,"b":0.4,"p":null,"ip":null,"r":null,"g":null},{"n":"Saint Pierre and Miquelon","c":"SPM","f":null,"d":39.2,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Saint Vincent and the Grenadines","c":"VCT","f":"F","d":92.7,"b":0.5,"p":282.05,"ip":30.1,"r":null,"g":null},{"n":"Samoa","c":"WSM","f":"F","d":12.2,"b":0.5,"p":25.15,"ip":25,"r":0,"g":0},{"n":"San Marino","c":"SMR","f":"F","d":94.7,"b":0.4,"p":551.46,"ip":51.7,"r":0,"g":0},{"n":"Sao Tome and Principe","c":"STP","f":"F","d":13.5,"b":0.1,"p":25.68,"ip":26.2,"r":null,"g":null},{"n":"Saudi Arabia","c":"SAU","f":"NF","d":13954.8,"b":358.2,"p":62.44,"ip":70.4,"r":7.75,"g":1.32},{"n":"Senegal","c":"SEN","f":"F","d":1305.2,"b":4.5,"p":34,"ip":25.9,"r":0,"g":0},{"n":"Serbia","c":"SRB","f":"F","d":5953.2,"b":26.3,"p":131.94,"ip":63.6,"r":5.48,"g":13.15},{"n":"Seychelles","c":"SYC","f":"PF","d":2355.8,"b":4.3,"p":4661.49,"ip":54.2,"r":0,"g":0},{"n":"Sierra Leone","c":"SLE","f":"PF","d":46.7,"b":1.5,"p":8.67,"ip":7.4,"r":0,"g":0},{"n":"Singapore","c":"SGP","f":"PF","d":6254.6,"b":76.3,"p":138.75,"ip":81.6,"r":13.74,"g":5.37},{"n":"Sint Maarten (Dutch part)","c":"SXM","f":null,"d":24.2,"b":0.4,"p":null,"ip":null,"r":0,"g":0},{"n":"Slovakia","c":"SVK","f":"F","d":4886.6,"b":24.2,"p":113.27,"ip":79.5,"r":10.17,"g":9.62},{"n":"Slovenia","c":"SVN","f":"F","d":2594.6,"b":14.1,"p":169.12,"ip":74.3,"r":2.09,"g":8.16},{"n":"Solomon Islands","c":"SLB","f":"PF","d":22.4,"b":0.6,"p":36.99,"ip":10,"r":0,"g":0},{"n":"Somalia","c":"SOM","f":"NF","d":70.6,"b":3.6,"p":29.01,"ip":1.8,"r":0,"g":0},{"n":"South Africa","c":"ZAF","f":"F","d":6392.9,"b":76.8,"p":22.38,"ip":51.5,"r":7.11,"g":12.91},{"n":"South Georgia and the South Sandwich Islands","c":"SGS","f":null,"d":0,"b":0,"p":null,"ip":null,"r":null,"g":null},{"n":"South Sudan","c":"SSD","f":"NF","d":19.5,"b":0.7,"p":3.2,"ip":5.7,"r":0,"g":0},{"n":"Spain","c":"ESP","f":"F","d":72888.2,"b":212.3,"p":200,"ip":78.3,"r":8.43,"g":11.9},{"n":"Sri Lanka","c":"LKA","f":"PF","d":872.4,"b":18.7,"p":18.8,"ip":22.1,"r":0.84,"g":2.4},{"n":"Sudan","c":"SDN","f":"NF","d":640.9,"b":17.5,"p":6.91,"ip":23.8,"r":1.85,"g":0},{"n":"Suriname","c":"SUR","f":"F","d":295.4,"b":2.1,"p":122.97,"ip":42.9,"r":0,"g":0},{"n":"Svalbard and Jan Mayen","c":"SJM","f":null,"d":0.2,"b":0,"p":null,"ip":null,"r":null,"g":null},{"n":"Sweden","c":"SWE","f":"F","d":19422.9,"b":140,"p":213.66,"ip":92.6,"r":4.84,"g":15.48},{"n":"Switzerland","c":"CHE","f":"F","d":14807.4,"b":124.5,"p":203.23,"ip":88,"r":8.62,"g":15.84},{"n":"Syrian Arab Republic","c":"SYR","f":"NF","d":2383.2,"b":51.7,"p":43.82,"ip":30.1,"r":2.3,"g":0.03},{"n":"Taiwan, Province of China","c":"TWN","f":"F","d":20938.4,"b":65.4,"p":null,"ip":null,"r":8.47,"g":3.54},{"n":"Tajikistan","c":"TJK","f":"NF","d":283.8,"b":10.3,"p":17.61,"ip":19,"r":0,"g":0},{"n":"Tanzania, United Republic of","c":"TZA","f":"PF","d":283.5,"b":4.7,"p":3.88,"ip":13.9,"r":0,"g":0},{"n":"Thailand","c":"THA","f":"NF","d":18065.4,"b":67.7,"p":64.53,"ip":40.7,"r":2.43,"g":2.85},{"n":"Timor-Leste","c":"TLS","f":"PF","d":24.1,"b":0.3,"p":9.6,"ip":20.8,"r":0,"g":0},{"n":"Togo","c":"TGO","f":"PF","d":174.6,"b":1.8,"p":28.7,"ip":8.2,"r":0,"g":0},{"n":"Tokelau","c":"TKL","f":null,"d":0.4,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Tonga","c":"TON","f":"F","d":13.8,"b":0.3,"p":36.04,"ip":37.7,"r":0,"g":0},{"n":"Trinidad and Tobago","c":"TTO","f":"F","d":1023.8,"b":3.9,"p":107.12,"ip":69.7,"r":1.07,"g":0},{"n":"Tunisia","c":"TUN","f":"F","d":3352.4,"b":37.6,"p":59.76,"ip":50.1,"r":12.07,"g":2.07},{"n":"Turkey","c":"TUR","f":"PF","d":17831.4,"b":951.9,"p":41.32,"ip":54.8,"r":3.6,"g":6.7},{"n":"Turkmenistan","c":"TKM","f":"NF","d":372.7,"b":35.9,"p":43.75,"ip":15.2,"r":0,"g":0},{"n":"Turks and Caicos Islands","c":"TCA","f":null,"d":50.2,"b":0.2,"p":null,"ip":null,"r":0,"g":0},{"n":"Tuvalu","c":"TUV","f":"F","d":5.9,"b":0,"p":123.41,"ip":42.8,"r":0,"g":0},{"n":"Uganda","c":"UGA","f":"NF","d":334.5,"b":9.5,"p":4.52,"ip":19.2,"r":0,"g":0},{"n":"Ukraine","c":"UKR","f":"PF","d":53137.2,"b":789.6,"p":237.46,"ip":49.6,"r":6.69,"g":5.94},{"n":"United Arab Emirates","c":"ARE","f":"NF","d":65402.9,"b":3189.6,"p":773.39,"ip":90.9,"r":8.16,"g":3.7},{"n":"United Kingdom of Great Britain and Northern Ireland","c":"GBR","f":"F","d":81737.7,"b":934.8,"p":135.6,"ip":92.6,"r":9.16,"g":20.83},{"n":"United States of America","c":"USA","f":"F","d":350228.4,"b":3642.3,"p":139.32,"ip":78.4,"r":14.49,"g":27.06},{"n":"Uruguay","c":"URY","f":"F","d":2538.4,"b":8.1,"p":116.78,"ip":63.7,"r":6.67,"g":13.25},{"n":"Uzbekistan","c":"UZB","f":"NF","d":863,"b":51.5,"p":6.71,"ip":40.8,"r":0,"g":2.68},{"n":"Vanuatu","c":"VUT","f":"F","d":42.9,"b":0.6,"p":76.74,"ip":20.4,"r":0,"g":0},{"n":"Venezuela (Bolivarian Republic of)","c":"VEN","f":"PF","d":10077.6,"b":43,"p":54.89,"ip":61.6,"r":8.4,"g":7.66},{"n":"Viet Nam","c":"VNM","f":"NF","d":15447.7,"b":60.7,"p":35.29,"ip":47.1,"r":6.72,"g":3.66},{"n":"Virgin Islands (British)","c":"VGB","f":null,"d":49.2,"b":0.5,"p":null,"ip":null,"r":null,"g":null},{"n":"Virgin Islands (U.S.)","c":"VIR","f":null,"d":138.3,"b":1.9,"p":234.25,"ip":54.8,"r":null,"g":null},{"n":"Wallis and Futuna","c":"WLF","f":null,"d":22.8,"b":0.1,"p":null,"ip":null,"r":0,"g":0},{"n":"Western Sahara","c":"ESH","f":"NF","d":0,"b":0,"p":null,"ip":null,"r":0,"g":0},{"n":"Yemen","c":"YEM","f":"NF","d":689.5,"b":83.5,"p":11,"ip":23.6,"r":2.54,"g":0},{"n":"Zambia","c":"ZMB","f":"PF","d":222.8,"b":5.6,"p":6.39,"ip":21.8,"r":0,"g":0},{"n":"Zimbabwe","c":"ZWE","f":"NF","d":256,"b":5.6,"p":8.81,"ip":21,"r":0,"g":0}]}</script>
+<script>
+(() => {
+"use strict";
+const REPO = "https://github.com/zhicongchen/seeking-anonymity-on-the-internet";
+const DOI = "https://doi.org/10.1177/14614448211072201";
+const DATA = JSON.parse(document.getElementById("study-data").textContent);
+const NS = "http://www.w3.org/2000/svg";
+const LEVELS = [
+  { k: "F",  label: "Free",        short: "F",  color: "#338ced" },
+  { k: "PF", label: "Partly free", short: "PF", color: "#e76624" },
+  { k: "NF", label: "Not free",    short: "NF", color: "#00a888" }
+];
+const NR = { k: "NR", label: "Not rated", color: "#5f5b6b" };
+const LV = Object.fromEntries(LEVELS.map(l => [l.k, l]));
+const nf = (d) => new Intl.NumberFormat("en-US", { maximumFractionDigits: d, minimumFractionDigits: d });
+const fmt0 = nf(0), fmt1 = nf(1), fmt2 = nf(2), fmt3 = nf(3);
+
+document.querySelectorAll(".js-repo").forEach(a => a.href = REPO + (a.dataset.path || ""));
+
+/* ---------- helpers ---------- */
+function el(tag, attrs = {}, parent, text) {
+  const isSvg = ["svg","g","path","line","rect","circle","text","tspan","use"].includes(tag);
+  const e = isSvg ? document.createElementNS(NS, tag) : document.createElement(tag);
+  for (const k in attrs) {
+    if (k === "class") e.setAttribute("class", attrs[k]);
+    else if (k === "style") e.setAttribute("style", attrs[k]);
+    else e.setAttribute(k, attrs[k]);
+  }
+  if (text != null) e.textContent = text;
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function niceTicks(min, max, count) {
+  const span = max - min || 1;
+  const step0 = span / count, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const err = step0 / mag;
+  const step = (err >= 7.5 ? 10 : err >= 3.5 ? 5 : err >= 1.5 ? 2 : 1) * mag;
+  const lo = Math.floor(min / step) * step, hi = Math.ceil(max / step) * step;
+  const out = [];
+  for (let v = lo; v <= hi + step / 2; v += step) out.push(+v.toFixed(10));
+  return { ticks: out, lo, hi, step };
+}
+function decimalsFor(step) { return step >= 1 ? 0 : Math.min(3, Math.ceil(-Math.log10(step))); }
+
+/* ---------- share links ---------- */
+(() => {
+  const url = location.protocol.startsWith("http") ? location.href.split("#")[0] : "https://zhicongchen.github.io/seeking-anonymity-on-the-internet/";
+  const text = "How do people learn to use Tor? Censorship drives searches in less free countries; the Dark Web drives use in free ones. Data from 247 countries, 2013–2017 (New Media & Society).";
+  document.getElementById("share-x").href = "https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(url);
+  document.getElementById("share-li").href = "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url);
+  document.getElementById("share-bs").href = "https://bsky.app/intent/compose?text=" + encodeURIComponent(text + " " + url);
+  const b = document.getElementById("share-copy");
+  b.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(url); b.textContent = "Link copied"; }
+    catch { b.textContent = url; }
+    setTimeout(() => b.textContent = "Copy link", 2200);
+  });
+})();
+
+/* ---------- hero stat ---------- */
+(() => {
+  const total = DATA.countries.reduce((s, c) => s + (c.d || 0), 0);
+  document.getElementById("stat-daily").textContent = (total / 1e6).toFixed(1) + "M";
+})();
+
+/* ---------- path model ---------- */
+(() => {
+  const H = [
+    { id: "H1a", e: ["e1"], n: ["DR","TOR"], ok: true, title: "Digital rights → Tor searches",
+      claim: "Countries that search more about surveillance, censorship and privacy also search more about Tor, Tails and PGP.",
+      est: "B = 0.024, 95% CI [0.012, 0.037], p < .001", sub: "Table 3, Model 2" },
+    { id: "H1b", e: ["e2"], n: ["DM","TOR"], ok: true, title: "Drug markets → Tor searches",
+      claim: "Searching about the Dark Web and drugs goes with searching for how to use Tor.",
+      est: "B = 0.031, 95% CI [0.018, 0.043], p < .001", sub: "Table 3, Model 2" },
+    { id: "H2", e: ["e3"], n: ["TOR","USE"], ok: true, title: "Tor searches → daily usage",
+      claim: "More how-to searching for Tor goes with higher daily Tor usage.",
+      est: "B = 0.034, 95% CI [0.015, 0.053], p < .001", sub: "Table 4, Model 7" },
+    { id: "H2a", e: ["e1","e3"], n: ["DR","TOR","USE"], ok: true, title: "Digital rights → Tor searches → usage",
+      claim: "Awareness of digital rights works partly through learning how to use Tor.",
+      est: "Indirect effect (ACME) = 0.004, p < .001", sub: "Direct effect 0.048 · total 0.049. Significant but small." },
+    { id: "H2b", e: ["e2","e3"], n: ["DM","TOR","USE"], ok: true, title: "Drug markets → Tor searches → usage",
+      claim: "Awareness of drug markets works partly through learning how to use Tor.",
+      est: "Indirect effect (ACME) = 0.001, p < .001", sub: "Direct effect 0.040 · total 0.041. Significant but small." },
+    { id: "H3a", e: ["e4"], n: ["DR","USE"], ok: true, title: "Digital rights → daily usage",
+      claim: "Digital-rights searches directly predict daily Tor usage. This is the strongest awareness path.",
+      est: "B = 0.048, 95% CI [0.029, 0.067], p < .001", sub: "Table 4, Model 7" },
+    { id: "H3b", e: ["e5"], n: ["DM","USE"], ok: true, title: "Drug markets → daily usage",
+      claim: "Drug-market searches directly predict daily Tor usage, slightly less strongly than digital rights.",
+      est: "B = 0.040, 95% CI [0.020, 0.060], p < .001", sub: "Table 4, Model 7" },
+    { id: "H4a", e: ["m1","e1"], n: ["LOF","DR","TOR"], ok: true, title: "Freedom moderates rights → Tor searches",
+      claim: "The digital-rights → Tor-search link is weaker in free regimes than in not-free ones.",
+      est: "Free × rights: −0.031* · Partly free × rights: −0.034*", sub: "Relative to not-free countries (Table 3, Model 3)" },
+    { id: "H4b", e: ["m3","e2"], n: ["LOF","DM","TOR"], ok: false, title: "Freedom moderates drugs → Tor searches",
+      claim: "Expected a stronger drug-markets → Tor-search link in free regimes.",
+      est: "Free × drugs: −0.016 · Partly free × drugs: −0.009", sub: "Neither interaction is significant (Table 3, Model 4)" },
+    { id: "H5a", e: ["m2","e4"], n: ["LOF","DR","USE"], ok: false, title: "Freedom moderates rights → usage",
+      claim: "Expected a stronger digital-rights → usage link in free regimes.",
+      est: "Free × rights: 0.028 · Partly free × rights: 0.030", sub: "Neither interaction is significant (Table 4)" },
+    { id: "H5b", e: ["m4","e5"], n: ["LOF","DM","USE"], ok: true, title: "Freedom moderates drugs → usage",
+      claim: "The drug-markets → usage link is stronger in free regimes and turns negative in not-free ones.",
+      est: "Free × drugs: +0.091* · Partly free × drugs: +0.081 (n.s.)", sub: "Not-free baseline slope: −0.045 (Table 4)" }
+  ];
+  const svg = document.getElementById("path-svg");
+  const edges = [...svg.querySelectorAll(".edge")];
+  const nodes = [...svg.querySelectorAll(".node")];
+  const box = document.getElementById("hyps");
+  const byEdge = {};
+  H.forEach(h => h.e.forEach(e => { if (!byEdge[e]) byEdge[e] = h; }));
+  // the first hypothesis that owns an edge as its *only* or primary path
+  const primary = { e1: "H1a", e2: "H1b", e3: "H2", e4: "H3a", e5: "H3b", m1: "H4a", m2: "H5a", m3: "H4b", m4: "H5b" };
+  edges.forEach(g => {
+    const ln = g.querySelector(".ln");
+    ln.setAttribute("marker-end", g.classList.contains("ns") ? "url(#ah-ns)" : "url(#ah)");
+  });
+  const buttons = H.map(h => {
+    const b = el("button", { type: "button", class: "hyp " + (h.ok ? "yes" : "no"), "aria-pressed": "false",
+      "aria-label": h.id + ": " + h.title + ", " + (h.ok ? "supported" : "not supported") }, box);
+    el("span", {}, b, h.id);
+    const s = el("svg", { width: 15, height: 15, "aria-hidden": "true" }, b);
+    el("use", { href: h.ok ? "#i-check" : "#i-x" }, s);
+    b.addEventListener("click", () => select(h.id, true));
+    b.addEventListener("mouseenter", () => select(h.id));
+    return b;
+  });
+
+  let pinned = "H3a", touched = false;
+  function select(id, pin, quiet) {
+    if (pin) pinned = id;
+    if (!quiet) touched = true;
+    const h = H.find(x => x.id === id);
+    svg.classList.toggle("dim", touched);
+    edges.forEach(g => {
+      const on = h.e.includes(g.dataset.e);
+      g.classList.toggle("on", on);
+      g.querySelector(".ln").setAttribute("marker-end", on ? "url(#ah-on)" : (g.classList.contains("ns") ? "url(#ah-ns)" : "url(#ah)"));
+    });
+    nodes.forEach(n => n.classList.toggle("on", h.n.includes(n.dataset.n)));
+    buttons.forEach((b, i) => b.setAttribute("aria-pressed", H[i].id === pinned ? "true" : "false"));
+    document.getElementById("d-id").textContent = h.id + (h.e.length > 1 && h.id.startsWith("H2") ? " · indirect path" : h.id.startsWith("H4") || h.id.startsWith("H5") ? " · moderation" : " · direct path");
+    document.getElementById("d-title").textContent = h.title;
+    document.getElementById("d-claim").textContent = h.claim;
+    const est = document.getElementById("d-est");
+    est.textContent = h.est;
+    el("small", {}, est, h.sub);
+    const v = document.getElementById("d-verdict");
+    v.innerHTML = "";
+    const span = el("span", { class: "verdict " + (h.ok ? "yes" : "no") }, v);
+    const s = el("svg", { width: 18, height: 18, "aria-hidden": "true" }, span);
+    el("use", { href: h.ok ? "#i-check" : "#i-x" }, s);
+    span.appendChild(document.createTextNode(h.ok ? "Supported" : "Not supported"));
+  }
+  edges.forEach(g => {
+    const id = primary[g.dataset.e];
+    g.addEventListener("mouseenter", () => select(id));
+    g.addEventListener("click", () => select(id, true));
+  });
+  svg.addEventListener("mouseleave", () => select(pinned));
+  box.addEventListener("mouseleave", () => select(pinned));
+  select(pinned, true, true);
+})();
+
+/* ---------- line chart ---------- */
+function lineChart(host, cfg) {
+  const tip = el("div", { class: "tip", role: "status" }, host);
+  let svg, state = { i: null };
+  const xs = cfg.series[0].x;
+  function draw() {
+    const W = Math.max(220, host.clientWidth);
+    const Hh = cfg.height || 300;
+    const m = { t: 24, r: cfg.short ? 30 : 92, b: 38, l: cfg.yPad || 40 };
+    const iw = W - m.l - m.r, ih = Hh - m.t - m.b;
+    let ymin = Infinity, ymax = -Infinity;
+    cfg.series.forEach(s => { s.lo.forEach(v => ymin = Math.min(ymin, v)); s.hi.forEach(v => ymax = Math.max(ymax, v)); });
+    const yt = niceTicks(ymin, ymax, cfg.yCount || 5);
+    const ydec = decimalsFor(yt.step);
+    const x0 = xs[0], x1 = xs[xs.length - 1];
+    const X = v => m.l + (v - x0) / (x1 - x0) * iw;
+    const Y = v => m.t + (1 - (v - yt.lo) / (yt.hi - yt.lo)) * ih;
+    if (svg) svg.remove();
+    svg = el("svg", { viewBox: `0 0 ${W} ${Hh}`, height: Hh, tabindex: 0, role: "img", "aria-label": cfg.aria });
+    host.insertBefore(svg, tip);
+    const ax = el("g", { class: "ax" }, svg);
+    yt.ticks.forEach(t => {
+      el("line", { x1: m.l, x2: m.l + iw, y1: Y(t), y2: Y(t), stroke: "#2a2833", "stroke-width": 1 }, ax);
+      el("text", { x: m.l - 8, y: Y(t) + 4, "text-anchor": "end" }, ax, t.toFixed(ydec));
+    });
+    el("line", { x1: m.l, x2: m.l + iw, y1: m.t + ih, y2: m.t + ih, stroke: "#4a4754", "stroke-width": 1 }, ax);
+    (cfg.xTicks || xs).forEach(t => el("text", { x: X(t), y: m.t + ih + 20, "text-anchor": "middle" }, ax, cfg.xFmt ? cfg.xFmt(t) : t));
+    if (cfg.xLabel) el("text", { class: "title", x: m.l + iw / 2, y: Hh - 2, "text-anchor": "middle" }, ax, cfg.xLabel);
+    if (cfg.yLabel) el("text", { class: "title", x: m.l - (cfg.yPad || 40) + 2, y: 11 }, ax, cfg.yLabel);
+    // bands then lines
+    cfg.series.forEach(s => {
+      let d = "";
+      s.x.forEach((x, i) => d += (i ? "L" : "M") + X(x).toFixed(1) + " " + Y(s.hi[i]).toFixed(1));
+      for (let i = s.x.length - 1; i >= 0; i--) d += "L" + X(s.x[i]).toFixed(1) + " " + Y(s.lo[i]).toFixed(1);
+      el("path", { d: d + "Z", fill: s.color, "fill-opacity": 0.1 }, svg);
+    });
+    cfg.series.forEach(s => {
+      let d = "";
+      s.x.forEach((x, i) => d += (i ? "L" : "M") + X(x).toFixed(1) + " " + Y(s.y[i]).toFixed(1));
+      el("path", { d, fill: "none", stroke: s.color, "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+    });
+    // end dots + direct labels with collision avoidance
+    const ends = cfg.series.map(s => ({ s, y: Y(s.y[s.y.length - 1]) })).sort((a, b) => a.y - b.y);
+    for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+    ends.forEach(o => {
+      const s = o.s, ex = X(s.x[s.x.length - 1]), ey = Y(s.y[s.y.length - 1]);
+      el("circle", { cx: ex, cy: ey, r: 4, fill: s.color, stroke: "#15131c", "stroke-width": 2 }, svg);
+      el("text", { x: ex + 9, y: o.y + 4, fill: "#a9a5b8", "font-size": 12, "font-family": "Quattrocento Sans, Segoe UI, Helvetica, Arial, sans-serif" }, svg, cfg.short ? s.short : s.label);
+    });
+    // hover layer
+    const cross = el("line", { y1: m.t, y2: m.t + ih, stroke: "#8a85a0", "stroke-width": 1, opacity: 0 }, svg);
+    const hdots = cfg.series.map(s => el("circle", { r: 4.5, fill: s.color, stroke: "#15131c", "stroke-width": 2, opacity: 0 }, svg));
+    const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih, fill: "transparent" }, svg);
+    function show(i) {
+      state.i = i;
+      const x = xs[i], px = X(x);
+      cross.setAttribute("x1", px); cross.setAttribute("x2", px); cross.setAttribute("opacity", 1);
+      cfg.series.forEach((s, k) => { hdots[k].setAttribute("cx", px); hdots[k].setAttribute("cy", Y(s.y[i])); hdots[k].setAttribute("opacity", 1); });
+      tip.innerHTML = "";
+      el("div", { class: "th" }, tip, cfg.tipHead(x));
+      cfg.series.map(s => ({ s, v: s.y[i] })).sort((a, b) => b.v - a.v).forEach(({ s, v }) => {
+        const r = el("div", { class: "row" }, tip);
+        el("span", { class: "key", style: `background:${s.color}` }, r);
+        el("b", {}, r, cfg.valFmt(v));
+        el("span", {}, r, s.label);
+        if (cfg.extra) el("em", {}, r, cfg.extra(v));
+      });
+      tip.classList.add("show");
+      const tw = tip.offsetWidth, hostW = host.clientWidth;
+      let left = px + 14; if (left + tw > hostW) left = px - tw - 14;
+      tip.style.left = Math.max(0, left) + "px"; tip.style.top = (m.t + 4) + "px";
+    }
+    function hide() { cross.setAttribute("opacity", 0); hdots.forEach(d => d.setAttribute("opacity", 0)); tip.classList.remove("show"); }
+    function nearest(clientX) {
+      const r = svg.getBoundingClientRect(); const px = (clientX - r.left) * (W / r.width);
+      const xv = x0 + (px - m.l) / iw * (x1 - x0);
+      let best = 0; xs.forEach((x, i) => { if (Math.abs(x - xv) < Math.abs(xs[best] - xv)) best = i; });
+      return best;
+    }
+    hit.addEventListener("pointermove", e => show(nearest(e.clientX)));
+    hit.addEventListener("pointerdown", e => show(nearest(e.clientX)));
+    hit.addEventListener("pointerleave", hide);
+    svg.addEventListener("focus", () => show(state.i ?? xs.length - 1));
+    svg.addEventListener("blur", hide);
+    svg.addEventListener("keydown", e => {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      e.preventDefault();
+      const step = cfg.keyStep || 1;
+      const i = Math.min(xs.length - 1, Math.max(0, (state.i ?? 0) + (e.key === "ArrowRight" ? step : -step)));
+      show(i);
+    });
+  }
+  draw();
+  let raf; new ResizeObserver(() => { cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); }).observe(host);
+  // data table view
+  if (cfg.table) {
+    const det = el("details", { class: "data" }, host.parentElement);
+    el("summary", {}, det, "Data table");
+    const t = el("table", { class: "dt" }, det);
+    const hr = el("tr", {}, el("thead", {}, t));
+    el("th", {}, hr, cfg.table.xHead);
+    cfg.series.forEach(s => el("th", {}, hr, cfg.short ? s.short : s.label));
+    const tb = el("tbody", {}, t);
+    cfg.table.rows.forEach(i => {
+      const tr = el("tr", {}, tb);
+      el("td", {}, tr, cfg.xFmt ? cfg.xFmt(xs[i]) : xs[i]);
+      cfg.series.forEach(s => el("td", {}, tr, cfg.valFmt(s.y[i]) + (cfg.table.ci ? `  [${cfg.valFmt(s.lo[i])}, ${cfg.valFmt(s.hi[i])}]` : "")));
+    });
+  }
+}
+
+function legendInto(node, short) {
+  LEVELS.forEach(l => { const s = el("span", {}, node); el("span", { class: "key", style: `background:${l.color}` }, s); s.appendChild(document.createTextNode(short ? `${l.label} (${l.short})` : l.label)); });
+}
+
+/* ---------- interaction charts ---------- */
+(() => {
+  document.querySelectorAll("[data-legend]").forEach(n => legendInto(n));
+  const mk = (obj) => LEVELS.map(l => ({ ...l, x: obj[l.k].x, y: obj[l.k].y, lo: obj[l.k].lo, hi: obj[l.k].hi }));
+  const pick = (xs, vals) => vals.map(v => xs.indexOf(v)).filter(i => i >= 0);
+  const r = mk(DATA.interactions.rights_to_search);
+  lineChart(document.getElementById("ch-rights"), {
+    series: r, height: 300, xLabel: "Digital-rights search index", yLabel: "Tor searches (log)",
+    aria: "Line chart: predicted Tor searches by digital-rights searches for free, partly free and not free countries. The not-free line is steepest.",
+    tipHead: x => "Digital-rights index = " + fmt1.format(x), valFmt: v => fmt2.format(v), keyStep: 2,
+    xTicks: [0, 5, 10, 15, 20], table: { xHead: "Rights index", rows: pick(r[0].x, [0, 5, 10, 15, 20, r[0].x[r[0].x.length - 1]]), ci: true }
+  });
+  const g = mk(DATA.interactions.drugs_to_usage);
+  lineChart(document.getElementById("ch-drugs"), {
+    series: g, height: 300, xLabel: "Drug-market search index", yLabel: "Daily Tor usage (log)",
+    aria: "Line chart: predicted daily Tor usage by drug-market searches. The free-country line rises, the not-free line falls.",
+    tipHead: x => "Drug-market index = " + fmt1.format(x), valFmt: v => fmt2.format(v),
+    extra: v => "≈ " + fmt0.format(Math.exp(v)) + " / day", keyStep: 2,
+    xTicks: [0, 5, 10, 15, 20, 25], table: { xHead: "Drugs index", rows: pick(g[0].x, [0, 5, 10, 15, 20, 25, g[0].x[g[0].x.length - 1]]), ci: true }
+  });
+})();
+
+/* ---------- trend small multiples ---------- */
+(() => {
+  legendInto(document.getElementById("trend-legend"), true);
+  const spec = [
+    ["usage", "tr-usage", "Daily Tor usage (log)"], ["tor", "tr-tor", "Tor search index (log)"],
+    ["rights", "tr-rights", "Digital-rights search index"], ["drugs", "tr-drugs", "Drug-market search index"]
+  ];
+  spec.forEach(([k, id, name]) => {
+    const T = DATA.trends[k];
+    const series = LEVELS.map(l => ({ ...l, x: T[l.k].year, y: T[l.k].mean, lo: T[l.k].lo, hi: T[l.k].hi, n: T[l.k].n }));
+    lineChart(document.getElementById(id), {
+      series, height: 230, short: true, yPad: 34, yCount: 4,
+      aria: `Line chart of ${name} by year, 2013 to 2017, for free, partly free and not free countries.`,
+      xFmt: y => "’" + String(y).slice(2), tipHead: y => String(y), valFmt: v => fmt2.format(v),
+      table: { xHead: "Year", rows: [0, 1, 2, 3, 4], ci: false }
+    });
+  });
+})();
+
+/* ---------- explorer ---------- */
+(() => {
+  const NAMES = {
+    "United States of America": "United States", "United Kingdom of Great Britain and Northern Ireland": "United Kingdom",
+    "Russian Federation": "Russia", "Iran (Islamic Republic of)": "Iran", "Korea, Republic of": "South Korea",
+    "Korea (Democratic People's Republic of)": "North Korea", "Moldova, Republic of": "Moldova", "Viet Nam": "Vietnam",
+    "Syrian Arab Republic": "Syria", "Lao People's Democratic Republic": "Laos", "Congo, Democratic Republic of the": "DR Congo",
+    "Tanzania, United Republic of": "Tanzania", "Taiwan, Province of China": "Taiwan", "Venezuela (Bolivarian Republic of)": "Venezuela",
+    "Bolivia (Plurinational State of)": "Bolivia", "Palestine, State of": "Palestine", "Micronesia (Federated States of)": "Micronesia",
+    "Brunei Darussalam": "Brunei", "Holy See": "Vatican City", "Falkland Islands (Malvinas)": "Falkland Islands",
+    "Cocos (Keeling) Islands": "Cocos Islands", "Saint Helena, Ascension and Tristan da Cunha": "Saint Helena",
+    "Virgin Islands (British)": "British Virgin Islands", "Virgin Islands (U.S.)": "U.S. Virgin Islands",
+    "Saint Martin (French part)": "Saint Martin", "Sint Maarten (Dutch part)": "Sint Maarten", "Bonaire, Sint Eustatius and Saba": "Caribbean Netherlands"
+  };
+  const C = DATA.countries.map(c => ({
+    name: NAMES[c.n] || c.n, iso: c.n, code: c.c, lvl: LV[c.f] ? c.f : "NR",
+    d: c.d, p: c.p, net: c.p ? c.d / c.p * 1e5 : null, s: c.d > 0 && c.b != null ? c.b / c.d * 100 : null
+  }));
+  // share-of-users stacked bar
+  const total = C.reduce((a, c) => a + c.d, 0);
+  const groups = [...LEVELS, NR].map(l => ({ l, v: C.filter(c => c.lvl === l.k).reduce((a, c) => a + c.d, 0), n: C.filter(c => c.lvl === l.k).length }));
+  const stack = document.getElementById("stack"), sl = document.getElementById("stack-legend");
+  stack.setAttribute("aria-label", groups.map(g => `${g.l.label}: ${fmt0.format(g.v / total * 100)}%`).join(", "));
+  groups.forEach(g => {
+    const pct = g.v / total * 100;
+    const seg = el("div", { style: `flex:${pct} 1 0;background:${g.l.color}`, title: `${g.l.label}: ${fmt1.format(pct)}% of daily clients (${g.n} countries)` }, stack);
+    if (pct >= 8) el("span", {}, seg, fmt0.format(pct) + "%");
+    const s = el("span", {}, sl);
+    el("span", { class: "key sw", style: `background:${g.l.color}` }, s);
+    el("b", {}, s, fmt1.format(pct) + "%");
+    s.appendChild(document.createTextNode(` ${g.l.label} · ${g.n} countries`));
+  });
+
+  const M = {
+    d: { label: "daily users", fmt: v => fmt0.format(v), ok: c => c.d != null, note: "Average daily clients, 2013–2017" },
+    p: { label: "per 100k internet users", fmt: v => fmt1.format(v), ok: c => c.p != null && c.net >= 100000, note: "Countries with ≥100,000 internet users" },
+    s: { label: "share via bridges", fmt: v => fmt1.format(v) + "%", ok: c => c.s != null && c.d >= 500, note: "Countries with ≥500 daily users. Bridges are used to get around blocking." }
+  };
+  const st = { m: "d", l: "all", q: "", all: false };
+  const rows = document.getElementById("rows"), more = document.getElementById("more");
+  const cnt = document.getElementById("ex-count"), note = document.getElementById("ex-note");
+  function render() {
+    const met = M[st.m];
+    const q = st.q.trim().toLowerCase();
+    let list = C.filter(met.ok).filter(c => st.l === "all" || c.lvl === st.l);
+    list.sort((a, b) => b[st.m] - a[st.m]);
+    list.forEach((c, i) => c.rank = i + 1);
+    const max = list.length ? list[0][st.m] : 1;
+    const shown = q ? list.filter(c => c.name.toLowerCase().includes(q) || c.iso.toLowerCase().includes(q) || (c.code || "").toLowerCase() === q) : (st.all ? list : list.slice(0, 15));
+    rows.innerHTML = "";
+    if (!shown.length) el("li", { class: "empty" }, rows, "No matching country for this filter.");
+    shown.forEach(c => {
+      const lv = LV[c.lvl] || NR;
+      const li = el("li", { title: c.iso + (c.net ? ` · ${fmt0.format(c.net)} internet users` : "") }, rows);
+      el("span", { class: "rk" }, li, c.rank);
+      const nm = el("span", { class: "nm" }, li);
+      el("span", {}, nm, c.name);
+      const tg = el("span", { class: "tag", title: lv.label }, nm);
+      el("i", { style: `background:${lv.color}` }, tg);
+      tg.appendChild(document.createTextNode(lv.k));
+      const tr = el("span", { class: "track" }, li);
+      el("span", { class: "bar", style: `width:calc(${Math.max(0.4, c[st.m] / max * 100)}% - 70px);background:${lv.color}` }, tr);
+      el("span", { class: "val" }, tr, met.fmt(c[st.m]));
+    });
+    const lvlName = st.l === "all" ? "countries & territories" : (LV[st.l].label.toLowerCase() + " countries");
+    cnt.textContent = q ? `${shown.length} match${shown.length === 1 ? "" : "es"} · ranked among ${list.length} ${lvlName}` :
+      `${st.all ? "All" : "Top " + Math.min(15, list.length) + " of"} ${list.length} ${lvlName}, by ${met.label}`;
+    note.textContent = met.note;
+    more.hidden = !!q || list.length <= 15;
+    more.textContent = st.all ? "Show top 15" : `Show all ${list.length}`;
+  }
+  function seg(id, key) {
+    const g = document.getElementById(id);
+    g.addEventListener("click", e => {
+      const b = e.target.closest("button"); if (!b) return;
+      g.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+      st[key] = b.dataset[key]; render();
+    });
+  }
+  seg("metric-seg", "m"); seg("level-seg", "l");
+  document.getElementById("q").addEventListener("input", e => { st.q = e.target.value; render(); });
+  more.addEventListener("click", () => { st.all = !st.all; render(); });
+  render();
+})();
+
+/* ---------- copy buttons ---------- */
+document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", async () => {
+  const txt = document.getElementById(b.dataset.copy).innerText.trim();
+  try { await navigator.clipboard.writeText(txt); b.textContent = "Copied"; b.classList.add("ok"); }
+  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById(b.dataset.copy)); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Press Ctrl+C"; }
+  setTimeout(() => { b.textContent = "Copy"; b.classList.remove("ok"); }, 2000);
+}));
+
+/* ---------- nav highlight + reveal ---------- */
+(() => {
+  const links = [...document.querySelectorAll(".nav-links a")];
+  const map = new Map(links.map(a => [a.getAttribute("href").slice(1), a]));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { links.forEach(a => a.classList.remove("active")); const a = map.get(e.target.id) || (e.target.id === "trends" ? map.get("freedom") : null); if (a) a.classList.add("active"); }
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("main section[id]").forEach(s => io.observe(s));
+  const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); rv.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach(n => rv.observe(n));
+})();
+})();
+</script>
+</body>
+</html>
